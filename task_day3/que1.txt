@@ -1,0 +1,20 @@
+DAY 3 - RAM HARDWARE REPORT
+Business: Shree Annapurna Kirana
+Billing PC RAM Inventory
+Date: 26-11-2026
+
+Slot: DIMM A
+Capacity: 8 GB
+DDR Generation: DDR3
+Rated Speed: 1600 MHz
+Configured Speed: 1600 MHz
+-----------------------------
+Slot: DIMM B
+Capacity: 8 GB
+DDR Generation: DDR3
+Rated Speed: 1600 MHz
+Configured Speed: 1600 MHz
+-----------------------------
+Slots Used: 2
+Total Slots: 2
+Slots Used / Total: 2 / 2

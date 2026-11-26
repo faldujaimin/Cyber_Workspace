@@ -1,0 +1,13 @@
+STORAGE COPY SPEED TEST
+========================================
+Date: 26-11-2026 18:19:56
+Computer: FALDU-JAIMIN-96
+Test size: 1024 MB (1 GB)
+Free space before test: 36.95 GB
+
+Copy time: 1.162 seconds
+Calculated speed: 881.16 MB/s
+Formula: 1024 / 1.162
+
+Note: This is a normal file-copy measurement.
+Windows caching and filesystem behavior may affect results.

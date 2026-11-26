@@ -1,0 +1,9 @@
+Directory: C:\Users\DELL\pc_hardware_passport
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         26-Nov-26   6:15 PM            438 day3_ram_report.txt
+-a----         26-Nov-26   6:18 PM            487 day3_storage_report.txt
+-a----         26-Nov-26   6:22 PM           1212 ram_pressure_proof.txt
+-a----         26-Nov-26   6:19 PM            377 storage_speed_proof.txt

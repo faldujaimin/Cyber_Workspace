@@ -1,0 +1,21 @@
+PC STORAGE HARDWARE REPORT
+========================================
+Date: 26-11-2026 18:18:38
+Computer: FALDU-JAIMIN-96
+
+----------------------------------------
+Model: POWER X SS1000
+Capacity: 238.47 GB
+Drive Type: SSD
+Interface: SATA
+Health Status: Healthy
+
+----------------------------------------
+Model: ST2000LM003 HN-M201RAD
+Capacity: 1863.02 GB
+Drive Type: HDD
+Interface: SATA
+Health Status: Healthy
+
+========================================
+END OF REPORT
