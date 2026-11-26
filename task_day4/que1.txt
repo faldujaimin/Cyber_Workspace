@@ -1,0 +1,326 @@
+SURAT LOOMTECH STUDIO
+GPU HARDWARE REPORT
+========================================
+Workstation: FALDU-JAIMIN-96
+Date: 26-11-2026 18:28:19
+
+GPU #1
+Name: AMD Radeon (TM) R5 M335
+Type: Needs model verification
+Driver Version: 27.20.20913.2000
+Driver Date: 02-08-2022
+Screen Resolution: Unavailable
+Refresh Rate: Unavailable
+Dedicated Video Memory: See DirectX details below
+----------------------------------------
+GPU #2
+Name: Intel(R) HD Graphics 520
+Type: Likely Integrated
+Driver Version: 31.0.101.2111
+Driver Date: 19-07-2022
+Screen Resolution: 1920 x 1080
+Refresh Rate: 60 Hz
+Dedicated Video Memory: See DirectX details below
+----------------------------------------
+
+DIRECTX VIDEO MEMORY AND DISPLAY DETAILS
+========================================
+Source: dxdiag_report.txt
+Use each Display Devices section to verify:
+- Card name
+- Display Memory (VRAM)
+- Dedicated Memory
+- Driver Version and Driver Date
+- Current Mode and Monitor information
+
+------------------
+System Information
+------------------
+      Time of this report: 11/26/2026, 18:27:56
+             Machine name: FALDU-JAIMIN-96
+               Machine Id: {58B858D9-2EA8-43FE-9A08-64E3789EB910}
+         Operating System: Windows 11 Home Single Language 64-bit (10.0, Build 22631) (22621.ni_release.220506-1250)
+                 Language: English (Regional Setting: English)
+      System Manufacturer: Dell Inc.
+             System Model: Inspiron 5559
+                     BIOS: 1.9.0 (type: UEFI)
+                Processor: Intel(R) Core(TM) i7-6500U CPU @ 2.50GHz (4 CPUs), ~2.6GHz
+                   Memory: 16384MB RAM
+      Available OS Memory: 16276MB RAM
+                Page File: 9585MB used, 7778MB available
+              Windows Dir: C:\WINDOWS
+          DirectX Version: DirectX 12
+      DX Setup Parameters: Not found
+         User DPI Setting: 120 DPI (125 percent)
+       System DPI Setting: 120 DPI (125 percent)
+          DWM DPI Scaling: UnKnown
+                 Miracast: Available, with HDCP
+Microsoft Graphics Hybrid: Not Supported
+ DirectX Database Version: 1.9.3
+           DxDiag Version: 10.00.22621.3527 64bit Unicode
+  DxDiag Previously: Crashed in system information (stage 3) & Direct3D (stage 2) & DirectSound (stage 2) & DirectInput (stage 1) & DirectShow (stage 1) & Diagnostics (stage 1) & MediaFoundation (stage 1) & USBDisplay (stage 1) & Holographic (stage 1). Re-running DxDiag with "dontskip" command line parameter or choosing not to bypass information gathering when prompted might result in DxDiag successfully obtaining this information
+
+------------
+DxDiag Notes
+------------
+      Display Tab 1: No problems found.
+      Display Tab 2: There is a problem with AMD Radeon (TM) R5 M335 device. For more information, search for 'graphics device driver error code 22' 
+        Sound Tab 1: No problems found.
+          Input Tab: 
+
+--------------------
+DirectX Debug Levels
+--------------------
+Direct3D:    0/4 (retail)
+DirectDraw:  0/4 (retail)
+DirectInput: 0/5 (retail)
+DirectMusic: 0/5 (retail)
+DirectPlay:  0/9 (retail)
+DirectSound: 0/5 (retail)
+DirectShow:  0/6 (retail)
+
+---------------
+Display Devices
+---------------
+           Card name: Intel(R) HD Graphics 520
+        Manufacturer: Intel Corporation
+           Chip type: Intel(R) HD Graphics Family
+            DAC type: Internal
+         Device Type: Full Device (POST)
+          Device Key: Enum\PCI\VEN_8086&DEV_1916&SUBSYS_06B21028&REV_07
+       Device Status: 0180200A [DN_DRIVER_LOADED|DN_STARTED|DN_DISABLEABLE|DN_NT_ENUMERATOR|DN_NT_DRIVER] 
+ Device Problem Code: No Problem
+ Driver Problem Code: Unknown
+      Display Memory: Unknown
+    Dedicated Memory: n/a
+       Shared Memory: n/a
+        Current Mode: 1920 x 1080 (32 bit) (60Hz)
+         HDR Support: Not Supported
+    Display Topology: Internal
+ Display Color Space: Unknown
+     Color Primaries: Unknown
+   Display Luminance: Unknown
+        Monitor Name: Generic PnP Monitor
+       Monitor Model: 
+          Monitor Id: 
+         Native Mode: 
+         Output Type: 
+Monitor Capabilities: HDR Not Supported
+Display Pixel Format: DISPLAYCONFIG_PIXELFORMAT_32BPP
+      Advanced Color: Not Supported
+         Driver Name: C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_51f685305808e3a5\igdumdim64.dll,C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_51f685305808e3a5\igd10iumd64.dll,C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_51f685305808e3a5\igd10iumd64.dll,C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_51f685305808e3a5\igd12umd64.dll
+ Driver File Version: Unknown (Unknown)
+      Driver Version: 31.0.101.2111
+         DDI Version: Unknown
+      Feature Levels: Unknown
+        Driver Model: WDDM 2.1
+ Hardware Scheduling: DriverSupportState:AlwaysOff Enabled:False 
+         Displayable: Not Supported 
+ Graphics Preemption: Triangle
+  Compute Preemption: Thread
+            Miracast: Supported
+      Detachable GPU: No
+ Hybrid Graphics GPU: Integrated
+      Power P-states: Not Supported
+      Virtualization: Not Supported
+          Block List: DISABLE_HWSCH
+  Catalog Attributes: Universal:False Declarative:True 
+   Driver Attributes: Final Retail
+    Driver Date/Size: Unknown, 0 bytes
+         WHQL Logo'd: n/a
+     WHQL Date Stamp: n/a
+   Device Identifier: Unknown
+           Vendor ID: 0x8086
+           Device ID: 0x1916
+           SubSys ID: 0x06B21028
+         Revision ID: 0x0007
+  Driver Strong Name: oem29.inf:5f63e534f36b7c6d:iSKLD_w10_DS:31.0.101.2111:PCI\VEN_8086&DEV_1916
+      Rank Of Driver: 00CF2001
+         Video Accel: Unknown
+         DXVA2 Modes: Unknown
+      Deinterlace Caps: n/a
+        D3D9 Overlay: Unknown
+             DXVA-HD: Unknown
+        DDraw Status: Disabled
+          D3D Status: Not Available
+          AGP Status: Not Available
+       MPO MaxPlanes: Unknown
+            MPO Caps: Unknown
+         MPO Stretch: Unknown
+     MPO Media Hints: Unknown
+         MPO Formats: Unknown
+    PanelFitter Caps: Unknown
+ PanelFitter Stretch: Unknown
+   Component Drivers: 
+             Driver Name: Unknown
+          Driver Version: Unknown
+             Driver Date: Unknown
+         Driver Provider: Unknown
+      Catalog Attributes: N/A
+             Driver Name: Unknown
+          Driver Version: Unknown
+             Driver Date: Unknown
+         Driver Provider: Unknown
+      Catalog Attributes: N/A
+
+           Card name: AMD Radeon (TM) R5 M335
+        Manufacturer: Advanced Micro Devices, Inc.
+           Chip type: AMD Radeon Graphics Processor (0x6660)
+            DAC type: Internal DAC(400MHz)
+         Device Type: n/a
+          Device Key: Enum\PCI\VEN_1002&DEV_6660&SUBSYS_06B21028&REV_81
+       Device Status: 01802400 [DN_HAS_PROBLEM|DN_DISABLEABLE|DN_NT_ENUMERATOR|DN_NT_DRIVER] 
+ Device Problem Code: 00000016 [CM_PROB_DISABLED] 
+ Driver Problem Code: Unknown
+      Display Memory: Unknown
+    Dedicated Memory: n/a
+       Shared Memory: n/a
+        Current Mode: Unknown
+         HDR Support: Unknown
+    Display Topology: Unknown
+ Display Color Space: Unknown
+     Color Primaries: Unknown
+   Display Luminance: Unknown
+         Driver Name: C:\Windows\System32\DriverStore\FileRepository\u0382934.inf_amd64_cbf07db13ec1507d\B381983\aticfx64.dll,C:\Windows\System32\DriverStore\FileRepository\u0382934.inf_amd64_cbf07db13ec1507d\B381983\aticfx64.dll,C:\Windows\System32\DriverStore\FileRepository\u0382934.inf_amd64_cbf07db13ec1507d\B381983\aticfx64.dll,C:\Windows\System32\DriverStore\FileRepository\u0382934.inf_amd64_cbf07db13ec1507d\B381983\amdxc64.dll
+ Driver File Version: Unknown (Unknown)
+      Driver Version: 27.20.20913.2000
+         DDI Version: Unknown
+      Feature Levels: Unknown
+        Driver Model: Unknown
+ Hardware Scheduling: 
+         Displayable: 
+ Graphics Preemption: Unknown
+  Compute Preemption: Unknown
+            Miracast: Unknown
+      Detachable GPU: No
+ Hybrid Graphics GPU: Unknown
+      Power P-states: Unknown
+      Virtualization: Not Supported
+          Block List: Unknown
+  Catalog Attributes: Universal:False Declarative:True 
+   Driver Attributes: Final Retail
+    Driver Date/Size: Unknown, 0 bytes
+         WHQL Logo'd: n/a
+     WHQL Date Stamp: n/a
+   Device Identifier: Unknown
+           Vendor ID: Unknown
+           Device ID: Unknown
+           SubSys ID: Unknown
+         Revision ID: Unknown
+  Driver Strong Name: oem26.inf:cb0ae414ccbef0c0:ati2mtag_R503:27.20.20913.2000:PCI\VEN_1002&DEV_6660&REV_81
+      Rank Of Driver: 00CF2000
+         Video Accel: Unknown
+         DXVA2 Modes: Unknown
+      Deinterlace Caps: n/a
+        D3D9 Overlay: Unknown
+             DXVA-HD: Unknown
+        DDraw Status: Disabled
+          D3D Status: Not Available
+          AGP Status: Not Available
+       MPO MaxPlanes: Unknown
+            MPO Caps: Unknown
+         MPO Stretch: Unknown
+     MPO Media Hints: Unknown
+         MPO Formats: Unknown
+    PanelFitter Caps: Unknown
+ PanelFitter Stretch: Unknown
+
+-------------
+Sound Devices
+-------------
+            Description: Speakers / Headphones (Realtek Audio)
+ Default Sound Playback: Yes
+ Default Voice Playback: Yes
+            Hardware ID: 
+        Manufacturer ID: N/A
+             Product ID: N/A
+                   Type: N/A
+            Driver Name: 
+         Driver Version: 
+      Driver Attributes: 
+            WHQL Logo'd: 
+          Date and Size: 
+            Other Files: 
+        Driver Provider: 
+         HW Accel Level: Emulation Only
+              Cap Flags: 0x0
+    Min/Max Sample Rate: 0, 0
+Static/Strm HW Mix Bufs: 0, 0
+ Static/Strm HW 3D Bufs: 0, 0
+              HW Memory: 0
+       Voice Management: No
+ EAX(tm) 2.0 Listen/Src: No, No
+   I3DL2(tm) Listen/Src: No, No
+Sensaura(tm) ZoomFX(tm): No
+
+---------------------
+Sound Capture Devices
+---------------------
+            Description: Microphone (Realtek Audio)
+  Default Sound Capture: Yes
+  Default Voice Capture: No
+            Driver Name: 
+         Driver Version: 
+      Driver Attributes: 
+          Date and Size: 
+              Cap Flags: 0x0
+           Format Flags: 0x0
+
+            Description: Stereo Mix (Realtek Audio)
+  Default Sound Capture: No
+  Default Voice Capture: Yes
+            Driver Name: 
+         Driver Version: 
+      Driver Attributes: 
+          Date and Size: 
+              Cap Flags: 0x0
+           Format Flags: 0x0
+
+---------------------
+Video Capture Devices
+Number of Devices: 0
+---------------------
+-------------------
+DirectInput Devices
+-------------------
+Poll w/ Interrupt: No
+
+-----------
+USB Devices
+-----------
+
+----------------
+Gameport Devices
+----------------
+
+------------
+PS/2 Devices
+------------
+
+---------------
+EVR Power Information
+---------------
+Current Setting: {5C67A112-A4C9-483F-B4A7-1D473BECAFDC} (Quality) 
+  Quality Flags: 2576
+    Enabled:
+    Force throttling
+    Allow half deinterlace
+    Allow scaling
+    Decode Power Usage: 100
+  Balanced Flags: 1424
+    Enabled:
+    Force throttling
+    Allow batching
+    Force half deinterlace
+    Force scaling
+    Decode Power Usage: 50
+  PowerFlags: 1424
+    Enabled:
+    Force throttling
+    Allow batching
+    Force half deinterlace
+    Force scaling
+    Decode Power Usage: 0
+
+
+END OF REPORT
