@@ -1,0 +1,21 @@
+CPU SUSTAINED CLOCK PERFORMANCE REPORT
+========================================
+Computer: FALDU-JAIMIN-96
+Date: 28-11-2026 16:53:01
+Processor: Intel(R) Core(TM) i7-6500U CPU @ 2.50GHz
+Logical processors: 4
+Reported base clock: 2601 MHz
+Test duration: Maximum 5 minutes
+Sampling interval: 60 seconds
+
+Minute 1 | Performance: 109.03% | Estimated clock: 2836 MHz
+Minute 2 | Performance: 109.44% | Estimated clock: 2847 MHz
+Minute 3 | Performance: 109.42% | Estimated clock: 2846 MHz
+Minute 4 | Performance: 109.37% | Estimated clock: 2845 MHz
+Minute 5 | Performance: 109.4% | Estimated clock: 2845 MHz
+
+Test ended: 28-11-2026 16:58:24
+Background CPU load jobs stopped.
+Clock values are estimates based on processor performance percentage.
+========================================
+END OF REPORT
