@@ -1,0 +1,65 @@
+PC HARDWARE BASELINE INVENTORY
+==============================================
+Computer: FALDU-JAIMIN-96
+Date: 28-11-2026 17:21:14
+
+COMMAND:
+Get-CimInstance Win32_PhysicalMemory
+
+OUTPUT:
+
+
+DeviceLocator        : DIMM A
+Capacity             : 8589934592
+SMBIOSMemoryType     : 24
+Speed                : 1600
+ConfiguredClockSpeed : 1600
+Manufacturer         : Samsung
+PartNumber           : M471B1G73QH0-YK0  
+
+DeviceLocator        : DIMM B
+Capacity             : 8589934592
+SMBIOSMemoryType     : 24
+Speed                : 1600
+ConfiguredClockSpeed : 1600
+Manufacturer         : Samsung
+PartNumber           : M471B1G73QH0-YK0
+
+==============================================
+
+COMMAND:
+Get-PhysicalDisk
+
+OUTPUT:
+
+FriendlyName           MediaType BusType          Size HealthStatus
+------------           --------- -------          ---- ------------
+POWER X SS1000         SSD       SATA     256060514304 Healthy     
+ST2000LM003 HN-M201RAD HDD       SATA    2000398934016 Healthy
+
+==============================================
+
+COMMAND:
+Get-CimInstance Win32_Processor
+
+OUTPUT:
+
+Name                                    
+----                                    
+Intel(R) Core(TM) i7-6500U CPU @ 2.50GHz
+
+==============================================
+
+COMMAND:
+Get-CimInstance Win32_VideoController
+
+OUTPUT:
+
+Name                    
+----                    
+AMD Radeon (TM) R5 M335 
+Intel(R) HD Graphics 520
+
+==============================================
+
+END OF BASELINE INVENTORY
