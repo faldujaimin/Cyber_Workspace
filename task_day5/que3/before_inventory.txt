@@ -1,0 +1,7 @@
+
+DeviceLocator   Capacity Speed Manufacturer PartNumber        
+-------------   -------- ----- ------------ ----------        
+DIMM A        8589934592  1600 Samsung      M471B1G73QH0-YK0  
+DIMM B        8589934592  1600 Samsung      M471B1G73QH0-YK0  
+
+
