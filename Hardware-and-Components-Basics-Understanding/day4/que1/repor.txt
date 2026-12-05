@@ -1,0 +1,107 @@
+# COMPUTER PRACTICAL REPORT
+## Creating and Configuring a Virtual PDF Printer in Windows
+
+**Practical Title:** Add a Printer and Print a Guest Bill  
+**Organization:** Hotel Saurashtra Residency, Rajkot  
+**Printer Name:** FRONTDESK_BILLS  
+**Operating System:** Windows 10/11  
+**Student Name:** Jaimin  
+**Date:** 05 December 2026
+
+---
+
+### 1. Objective
+
+To add a virtual printer named `FRONTDESK_BILLS` using the built-in Microsoft Print to PDF driver, configure it as the default printer, and print a sample guest bill for Room 204.
+
+### 2. Requirements
+
+- Windows operating system
+- Administrator PowerShell
+- Built-in Microsoft Print to PDF driver
+- Notepad application
+- No external driver installation
+
+### 3. Procedure
+
+**Step 1: Disable automatic default printer management**
+
+1. Open Windows Settings.
+2. Navigate to Bluetooth & devices → Printers & scanners.
+3. Turn off the option **Let Windows manage my default printer**.
+
+**Step 2: Add a virtual printer**
+
+Opened Administrator PowerShell and executed:
+
+```powershell
+Add-Printer -Name "FRONTDESK_BILLS" `
+-DriverName "Microsoft Print To PDF" `
+-PortName "PORTPROMPT:"
+```
+
+**Step 3: Set the default printer**
+
+Configured `FRONTDESK_BILLS` as the default printer using:
+
+```powershell
+rundll32 printui.dll,PrintUIEntry /y /n "FRONTDESK_BILLS"
+```
+
+**Step 4: Create the guest bill**
+
+Created a text file named `guest_bill_204.txt` using Notepad with the following sample information:
+
+```text
+HOTEL SAURASHTRA RESIDENCY - RAJKOT
+GUEST BILL | ROOM 204 | DEMO GUEST
+TOTAL AMOUNT: Rs. 1500 (SAMPLE)
+```
+
+**Step 5: Print the guest bill**
+
+Opened the text file in Notepad, selected Print, and chose `FRONTDESK_BILLS` as the printer. The intended output filename was `guest_bill_204.pdf`.
+
+### 4. Verification and Observations
+
+The following PowerShell command was executed:
+
+```powershell
+Get-CimInstance Win32_Printer |
+Where-Object Default |
+Select-Object Name, Default
+```
+
+**Actual output:**
+
+```text
+Name              Default
+----              -------
+FRONTDESK_BILLS   True
+```
+
+The PDF file was checked using:
+
+```powershell
+Test-Path "$env:USERPROFILE\Desktop\guest_bill_204.pdf"
+```
+
+**Actual output:**
+
+```text
+False
+```
+
+### 5. Result
+
+- The virtual printer `FRONTDESK_BILLS` was successfully configured.
+- The Microsoft Print To PDF driver was selected.
+- The printer was successfully configured as the Windows default printer.
+- The sample guest bill was created.
+- The final PDF file was not found at the expected Desktop location during verification. Therefore, successful PDF generation remains unconfirmed.
+
+### 6. Conclusion
+
+In this practical, I learned how to configure a virtual PDF printer in Windows using Administrator PowerShell. I successfully added `FRONTDESK_BILLS` and configured it as the default printer. I also learned how to create a guest bill using Notepad and verify printer configuration and output files using PowerShell.
+
+**Practical Status:** Printer configuration completed; PDF output verification pending.

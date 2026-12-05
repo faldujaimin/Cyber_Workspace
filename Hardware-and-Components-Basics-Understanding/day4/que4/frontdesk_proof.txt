@@ -1,0 +1,32 @@
+﻿FRONTDESK PRINTER PROOF
+=======================
+
+1. PRINTER DETAILS
+
+
+Name          : FRONTDESK_BILLS
+DriverName    : Microsoft Print To PDF
+PortName      : PORTPROMPT:
+PrinterStatus : Normal
+
+
+
+
+
+2. DEFAULT PRINTER
+
+Name           
+----           
+FRONTDESK_BILLS
+
+
+
+
+3. PRESENT CAMERA DEVICES
+
+Status Class  FriendlyName      InstanceId                                 
+------ -----  ------------      ----------                                 
+OK     Camera Integrated Webcam USB\VID_1BCF&PID_2B90&MI_00\6&12F8F2E7&0...
+
+
+
