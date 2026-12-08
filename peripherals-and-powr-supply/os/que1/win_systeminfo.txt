@@ -1,0 +1,65 @@
+﻿
+Host Name:                 LABPC
+OS Name:                   Microsoft Windows 11 Home Single Language
+OS Version:                10.0.22631 N/A Build 22631
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          student
+Registered Organization:   
+Product ID:                00342-41308-25821-AAOEM
+Original Install Date:     30-Dec-23, 3:47:54 PM
+System Boot Time:          08-Dec-26, 4:47:29 PM
+System Manufacturer:       Dell Inc.
+System Model:              Inspiron 5559
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 78 Stepping 3 GenuineIntel ~2601 Mhz
+BIOS Version:              Dell Inc. 1.9.0, 07-Sep-20
+Windows Directory:         C:\WINDOWS
+System Directory:          C:\WINDOWS\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              00004009
+Time Zone:                 (UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi
+Total Physical Memory:     16,276 MB
+Available Physical Memory: 7,032 MB
+Virtual Memory: Max Size:  17,428 MB
+Virtual Memory: Available: 7,056 MB
+Virtual Memory: In Use:    10,372 MB
+Page File Location(s):     C:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\LABPC
+Hotfix(s):                 4 Hotfix(s) Installed.
+                           [01]: KB5066133
+                           [02]: KB5027397
+                           [03]: KB5068865
+                           [04]: KB5068070
+Network Card(s):           5 NIC(s) Installed.
+                           [01]: Realtek PCIe FE Family Controller
+                                 Connection Name: Ethernet
+                                 Status:          Media disconnected
+                           [02]: Intel(R) Dual Band Wireless-AC 3160
+                                 Connection Name: Wi-Fi
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     10.192.62.181
+                                 IP address(es)
+                                 [01]: 10.192.62.114
+                           [03]: VMware Virtual Ethernet Adapter for VMnet1
+                                 Connection Name: VMware Network Adapter VMnet1
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     192.168.197.254
+                                 IP address(es)
+                                 [01]: 192.168.197.1
+                           [04]: VMware Virtual Ethernet Adapter for VMnet8
+                                 Connection Name: VMware Network Adapter VMnet8
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     192.168.225.254
+                                 IP address(es)
+                                 [01]: 192.168.225.1
+                           [05]: TAP-ProtonVPN Windows Adapter V9
+                                 Connection Name: Local Area Connection
+                                 Status:          Media disconnected
+Hyper-V Requirements:      A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+
+
