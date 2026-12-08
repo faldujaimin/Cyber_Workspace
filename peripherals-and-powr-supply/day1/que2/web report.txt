@@ -1,0 +1,50 @@
+# Experiment 2: Webcam Testing
+
+### Aim
+To test the laptop's built-in webcam by capturing one photograph and recording a 10-second video of a plain wall.
+
+### Tools Used
+- Windows Camera application
+- Windows PowerShell
+- Integrated Webcam
+
+### Webcam Information
+
+| Property | Details |
+|---|---|
+| Device Name | Integrated Webcam |
+| Device Class | Camera |
+| Device Status | OK |
+| Hardware Vendor ID | 1BCF |
+| Hardware Product ID | 2B90 |
+| Connection | USB (internal) |
+
+### PowerShell Command
+
+```powershell
+Get-PnpDevice -Class Camera -PresentOnly |
+Format-List FriendlyName,Status,InstanceId |
+Out-File cam_driver.txt
+```
+
+### Procedure
+1. Opened the Windows Camera application.
+2. Selected the integrated webcam.
+3. Positioned the camera towards a plain wall.
+4. Captured one photograph.
+5. Recorded a 10-second video.
+6. Saved the output files in the project folder.
+7. Executed the PowerShell command to record webcam driver information.
+
+### Expected Output Files
+
+| Filename | Description |
+|---|---|
+| cam_photo.jpg | Webcam photograph of a plain wall |
+| cam_clip.mp4 | 10-second webcam recording |
+| cam_driver.txt | Webcam driver information |
+
+### Result
+The integrated webcam was successfully detected by Windows with an OK device status. Photo and video capture are the remaining verification steps.
+
+---

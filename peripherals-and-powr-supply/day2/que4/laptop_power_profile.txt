@@ -1,0 +1,44 @@
+DR. PATEL'S DENTAL CLINIC
+Satellite, Ahmedabad
+
+LAPTOP POWER PROFILE
+
+Laptop: Dell Inspiron 5559
+
+CHARGER LABEL DETAILS
+Brand: Artis
+Model: AR0501
+Input range: AC 100-240 V
+Input current: 1.5 A
+Frequency: 50-60 Hz
+Output voltage: 19.5 V
+Output current: 3.34 A
+Calculated output power: 65.13 W
+Charger rated power: 65 W
+
+BATTERY DETAILS
+Battery name: DELL 7PY0D37
+Manufacturer: LGC-LGC2.80
+Chemistry: Li-ion
+Design capacity: 41,440 mWh
+Full charge capacity: 1,865 mWh
+Calculated battery wear: 95.50%
+Remaining full-charge capacity: 4.50%
+Cycle count: Not reported
+
+CALCULATION
+Battery wear (%) = (Design capacity - Full charge capacity) / Design capacity x 100
+                 = (41,440 - 1,865) / 41,440 x 100
+                 = 95.50%
+
+Charger power (W) = Output voltage x Output current
+                  = 19.5 x 3.34
+                  = 65.13 W
+
+SOURCE
+Charger label and Windows powercfg battery report (battery_report.html).
+
+NOTE
+The reported full charge capacity is extremely low compared with the design capacity.
+Recheck the battery_report.html value to ensure 1,865 mWh was copied correctly.
+If confirmed, the battery has approximately 95.50% wear and may need replacement.

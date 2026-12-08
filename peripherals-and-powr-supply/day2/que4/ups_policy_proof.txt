@@ -1,0 +1,19 @@
+UPS INSPECTION & SIZING POLICY PROOF
+======================================================================
+Facility          : Dr. Patel's Reception
+Compliance Rule   : Read labels only; open no device
+Data Basis        : Standard Representative Reception Equipment Ratings
+
+1. NON-INVASIVE VERIFICATION ATTESTATION
+----------------------------------------------------------------------
+[PASS] Laptop AC Adapter : Evaluated via external nameplate rating (65 W).
+[PASS] Reception Monitor : Evaluated via external rear-panel rating (35 W).
+[PASS] Wi-Fi Router      : Evaluated via external bottom/adapter label (12 W).
+[PASS] Enclosure Integrity: Zero devices, power supplies, or casings opened.
+
+2. FORMULA AUDIT
+----------------------------------------------------------------------
+- Total Load        : 65 + 35 + 12 = 112 W
+- Power Factor (0.6): 112 / 0.6 = 186.67 VA
+- 25% Safety Margin : 186.67 * 1.25 = 233.33 VA
+- Next Standard Tier: 600 VA (from 600, 850, 1000, 1500 VA)

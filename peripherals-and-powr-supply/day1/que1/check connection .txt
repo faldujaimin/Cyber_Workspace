@@ -1,0 +1,42 @@
+# Experiment 1: Peripheral Inventory
+
+### Aim
+To identify the physical peripherals connected to the laptop and record their device names, interfaces and types.
+
+### Tools Used
+- Windows Device Manager
+- Windows PowerShell
+- `Get-PnpDevice` command
+
+### Procedure
+1. Opened Windows PowerShell.
+2. Executed `Get-PnpDevice -PresentOnly` to identify connected hardware.
+3. Filtered devices by Keyboard, Mouse, Monitor and Camera classes.
+4. Inspected device Instance IDs and parent connections.
+5. Identified the external Dell mouse as a USB-A device through physical inspection.
+6. Created the `medical_store_peripherals.csv` file.
+
+### Detected Hardware
+
+| Device | Type | Status |
+|---|---|---|
+| Standard PS/2 Keyboard | Input | OK |
+| PS/2 Compatible Mouse (Touchpad) | Input | OK |
+| HID-compliant mouse (Dell USB) | Input | OK |
+| Integrated Webcam | Imaging | OK |
+| Integrated Monitor | Output | OK |
+
+### Verified CSV Entry
+
+| device_name | interface | type |
+|---|---|---|
+| HID-compliant mouse | USB-A | input |
+
+Other detected devices require interface verification against the assignment's permitted interface list before inclusion in the final CSV.
+
+### Result
+Successfully detected the laptop's keyboard, pointing devices, integrated webcam and display. Created the peripheral inventory CSV file.
+
+---
+
+

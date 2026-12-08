@@ -1,7 +1,0 @@
-component,make_model,key_spec,user_replaceable
-motherboard,Dell Inc. 0K64R6 (Version A00),Dell Inspiron 5559 system board; Intel HM170 chipset; 2x DDR3L SODIMM slots,no
-CPU,Intel(R) Core(TM) i7-6500U,2.50 GHz base clock; 2 cores; 4 logical processors (BGA package),no
-RAM,DDR3L SODIMM (Dell Inspiron 5559),15.89 GB installed (16 GB nominal) across 2 user-accessible SODIMM slots,yes
-storage,POWER X SS1000 / Seagate ST2000LM003 HN-M201RAD,238.47 GB SSD + 1863.02 GB HDD (2.5-inch SATA / optical bay drive),yes
-GPU,AMD Radeon (TM) R5 M335 / Intel(R) HD Graphics 520,Dedicated AMD Radeon R5 M335 + Integrated Intel HD Graphics 520 (soldered),no
-power source,Artis AR0501,"65W AC Adapter; Input: AC 100-240V, 1.5A, 50-60Hz; Output: 19.5V DC, 3.34A",yes

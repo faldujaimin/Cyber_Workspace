@@ -1,0 +1,31 @@
+# Experiment 3: Printer Testing
+
+### Aim
+To test the built-in Microsoft Print to PDF printer and obtain its configuration details.
+
+### Tools Used
+- Windows 11 Settings
+- Microsoft Print to PDF
+- Windows PowerShell
+
+### Procedure
+1. Opened Settings and navigated to Bluetooth & devices > Printers & scanners.
+2. Selected Microsoft Print to PDF.
+3. Opened Printer properties.
+4. Selected Print Test Page.
+5. Saved the generated PDF as `test_page.pdf`.
+6. Executed the following PowerShell command:
+
+```powershell
+Get-Printer -Name "Microsoft Print to PDF" |
+Format-List Name,DriverName,PortName,PrinterStatus |
+Out-File printer_info.txt
+```
+
+### Output Files
+- `test_page.pdf` – Generated printer test page.
+- `printer_info.txt` – Printer configuration information.
+
+### Result
+The built-in PDF printer configuration was retrieved and the test page was generated successfully after completing the printing procedure.
+
