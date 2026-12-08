@@ -1,0 +1,201 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261205163917
+Username: Sarthak\hp
+RunAs User: Sarthak\hp
+Configuration Name: 
+Machine: Sarthak (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 4312
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Sarth\Desktop\print_queue_log.txt
+PS C:\Users\DELL> Write-Host "`n=== SAI COACHING CLASSES ==="
+
+=== SAI COACHING CLASSES ===
+PS C:\Users\DELL> Write-Host "Practical: Clear a Jammed Print Queue"
+Practical: Clear a Jammed Print Queue
+PS C:\Users\DELL> Write-Host "Date: $(Get-Date)"
+Date: 12/05/2026 16:39:18
+PS C:\Users\DELL> Write-Host "Printer: $Printer"
+Printer: Microsoft Print to PDF
+PS C:\Users\DELL> # Create three receipt files
+PS C:\Users\DELL> $Files = @(
+    "fee_receipt_002.txt",
+    "fee_receipt_003.txt",
+    "fee_receipt_004.txt"
+)
+PS C:\Users\DELL> foreach ($File in $Files) {
+    $Path = Join-Path $Desktop $File
+
+    @"
+SAI COACHING CLASSES - VADODARA
+Fee Receipt: $File
+Student: Demo Student
+Status: PAID
+Thank you!
+"@ | Set-Content $Path
+
+    Write-Host "Created: $Path"
+}
+Created: C:\Users\DELL\Desktop\fee_receipt_002.txt
+Created: C:\Users\DELL\Desktop\fee_receipt_003.txt
+Created: C:\Users\DELL\Desktop\fee_receipt_004.txt
+PS C:\Users\DELL> Write-Host "`n[STEP 1] Pause the printer"
+
+[STEP 1] Pause the printer
+PS C:\Users\DELL> Write-Host "Open Settings > Bluetooth & devices > Printers & scanners."
+Open Settings > Bluetooth & devices > Printers & scanners.
+PS C:\Users\DELL> Write-Host "Select Microsoft Print to PDF > Open print queue."
+Select Microsoft Print to PDF > Open print queue.
+PS C:\Users\DELL> Write-Host "Choose Printer > Pause Printing."
+Choose Printer > Pause Printing.
+PS C:\Users\DELL> Read-Host "Press Enter after you have paused the queue"
+
+PS C:\Users\DELL> # Send three separate Notepad print jobs
+PS C:\Users\DELL> foreach ($File in $Files) {
+    $Path = Join-Path $Desktop $File
+
+    Write-Host "`nOpening $File"
+    Start-Process notepad.exe -ArgumentList "`"$Path`""
+
+    Read-Host "In Notepad, press Ctrl+P, select Microsoft Print to PDF, click Print, close Notepad, then press Enter here"
+}
+
+Opening fee_receipt_002.txt
+
+
+Opening fee_receipt_003.txt
+
+
+Opening fee_receipt_004.txt
+
+PS C:\Users\DELL> # Verify the queued jobs
+PS C:\Users\DELL> Write-Host "`n[STEP 2] Check queued print jobs"
+
+[STEP 2] Check queued print jobs
+PS C:\Users\DELL> $Jobs = @(Get-PrintJob -PrinterName $Printer)
+PS C:\Users\DELL> $Jobs | Format-Table ID, DocumentName, JobStatus -AutoSize
+PS C:\Users\DELL> Write-Host "`nTotal jobs currently in queue: $($Jobs.Count)"
+
+Total jobs currently in queue: 0
+PS C:\Users\DELL> # Select only the three practical receipt jobs
+PS C:\Users\DELL> $ReceiptJobs = @(
+    $Jobs | Where-Object {
+        $_.DocumentName -match "fee_receipt_00[2-4]\.txt"
+    }
+)
+PS C:\Users\DELL> Write-Host "`n[STEP 3] Remove the three receipt jobs"
+
+[STEP 3] Remove the three receipt jobs
+PS C:\Users\DELL> if ($ReceiptJobs.Count -eq 3) {
+    foreach ($Job in $ReceiptJobs) {
+        Write-Host "Removing job ID: $($Job.ID) - $($Job.DocumentName)"
+        Remove-PrintJob -PrinterName $Printer -ID $Job.ID
+    }
+}
+PS C:\Users\DELL> else {
+    Write-Warning "Expected 3 receipt jobs, but found $($ReceiptJobs.Count). Check the queue and job names before proceeding."
+}
+else : The term 'else' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ else {
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (else:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+else : The term 'else' is not recognized as the name of a cmdlet,
+function, script file, or operable program. Check the spelling of the
+name, or if a path was included, verify that the path is correct and try
+again.
+At line:1 char:1
++ else {
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (else:String) [], CommandNot
+   FoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\DELL> # Resume the printer without restarting the spooler
+PS C:\Users\DELL> Write-Host "`n[STEP 4] Resume printing"
+
+[STEP 4] Resume printing
+PS C:\Users\DELL> Resume-Printer -Name $Printer
+Resume-Printer : The term 'Resume-Printer' is not recognized as the name of a cmdlet, function, script file, or 
+operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try 
+again.
+At line:1 char:1
++ Resume-Printer -Name $Printer
++ ~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Resume-Printer:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+Resume-Printer : The term 'Resume-Printer' is not recognized as the name
+of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is
+correct and try again.
+At line:1 char:1
++ Resume-Printer -Name $Printer
++ ~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Resume-Printer:String) [],
+   CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\DELL> Write-Host "Resume command executed."
+Resume command executed.
+PS C:\Users\DELL> # Final queue verification
+PS C:\Users\DELL> Write-Host "`n[STEP 5] Final queue status"
+
+[STEP 5] Final queue status
+PS C:\Users\DELL> $FinalJobs = @(Get-PrintJob -PrinterName $Printer)
+PS C:\Users\DELL> $FinalJobs | Format-Table ID, DocumentName, JobStatus -AutoSize
+PS C:\Users\DELL> Write-Host "Remaining jobs: $($FinalJobs.Count)"
+Remaining jobs: 0
+PS C:\Users\DELL> if ($FinalJobs.Count -eq 0) {
+    Write-Host "SUCCESS: Print queue is empty."
+}
+SUCCESS: Print queue is empty.
+PS C:\Users\DELL> else {
+    Write-Warning "Queue still contains jobs. Inspect them before removing anything else."
+}
+else : The term 'else' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ else {
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (else:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+else : The term 'else' is not recognized as the name of a cmdlet,
+function, script file, or operable program. Check the spelling of the
+name, or if a path was included, verify that the path is correct and try
+again.
+At line:1 char:1
++ else {
++ ~~~~
+    + CategoryInfo          : ObjectNotFound: (else:String) [], CommandNot
+   FoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\DELL> Write-Host "`nSpooler service status (verification only):"
+
+Spooler service status (verification only):
+PS C:\Users\DELL> Get-Service Spooler | Format-Table Name, Status
+
+Name     Status
+----     ------
+Spooler Running
+
+
+PS C:\Users\DELL> Write-Host "`nLog file: $Log"
+
+Log file: C:\Users\DELL\Desktop\print_queue_log.txt
+PS C:\Users\DELL> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261205164035
+**********************

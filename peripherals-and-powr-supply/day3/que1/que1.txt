@@ -1,0 +1,77 @@
+
+# Sai Coaching Classes - Printer Troubleshooting Practical
+# Printer: Microsoft Print to PDF
+
+$LogPath = "$env:USERPROFILE\Desktop\spooler_fault_log.txt"
+$ReceiptPath = "$env:USERPROFILE\Desktop\fee_receipt_001.txt"
+$PrinterName = "Microsoft Print to PDF"
+
+Start-Transcript -Path $LogPath -Force
+
+Write-Host "`n===== SAI COACHING CLASSES ====="
+Write-Host "Practical: Printer Not Printing Fault"
+Write-Host "Date: $(Get-Date)"
+Write-Host "================================"
+
+# Create sample fee receipt
+@"
+SAI COACHING CLASSES
+Vadodara, Gujarat
+
+Fee Receipt No: 001
+Student Name: Demo Student
+Course: Computer Fundamentals
+Status: PAID
+
+Thank you!
+"@ | Set-Content -Path $ReceiptPath
+
+Write-Host "`n[STEP 1] Check Spooler before fault"
+Get-Service Spooler | Format-List Name, Status, StartType
+
+# Stop Print Spooler
+Write-Host "`n[STEP 2] Stopping Print Spooler"
+Stop-Service Spooler -Force -ErrorAction Stop
+Get-Service Spooler | Format-List Name, Status
+
+# Attempt printing while service is stopped
+Write-Host "`n[STEP 3] Attempt printing during fault"
+
+try {
+    Get-Content $ReceiptPath -Raw |
+        Out-Printer -Name $PrinterName -ErrorAction Stop
+    Write-Host "Print command submitted. Check whether printing actually succeeded."
+}
+catch {
+    Write-Host "EXPECTED PRINT FAILURE:"
+    Write-Host $_.Exception.Message
+}
+
+# Restart Print Spooler
+Write-Host "`n[STEP 4] Restarting Print Spooler"
+Start-Service Spooler
+Start-Sleep -Seconds 3
+
+Write-Host "`n[STEP 5] Check Spooler after repair"
+Get-Service Spooler | Format-List Name, Status, StartType
+
+# Retry printing
+Write-Host "`n[STEP 6] Retry printing after repair"
+
+try {
+    Get-Content $ReceiptPath -Raw |
+        Out-Printer -Name $PrinterName -ErrorAction Stop
+
+    Write-Host "Print command submitted successfully."
+    Write-Host "Check the Microsoft Print to PDF Save dialog."
+}
+catch {
+    Write-Host "PRINT RETRY ERROR:"
+    Write-Host $_.Exception.Message
+}
+
+Write-Host "`n===== PRACTICAL COMPLETED ====="
+Write-Host "Receipt: $ReceiptPath"
+Write-Host "Log: $LogPath"
+
+Stop-Transcript

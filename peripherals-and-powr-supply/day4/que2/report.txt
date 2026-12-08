@@ -1,0 +1,21 @@
+Step 1 — Disable camera permissions
+1. Press Win + I to open Settings.
+2. Navigate to Privacy & security → Camera.
+3. Turn Camera access OFF.
+On Windows 10, turn OFF Allow apps to access your camera.
+
+Step 2 — Capture the blocked-camera failure
+1. Open the Windows Camera app.
+2. Wait for the permission error or blocked-camera screen.
+3. Press Win + Shift + S.
+4. Select the Camera app window.
+5. Save the screenshot as:
+camera_blocked.png
+
+Save it somewhere easy to find, such as your Desktop.
+Step 3 — Restore camera permissions
+1. Return to Settings → Privacy & security → Camera.
+2. Turn Camera access ON.
+3. Ensure the Camera app is allowed to access the camera.
+4. Open the Camera app again.
+5. Verify that the webcam works.

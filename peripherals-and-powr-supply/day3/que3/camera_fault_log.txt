@@ -1,0 +1,98 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261205164540
+Username: FALDU-JAIMIN-96\DELL
+RunAs User: FALDU-JAIMIN-96\DELL
+Configuration Name: 
+Machine: FALDU-JAIMIN-96 (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 4312
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\DELL\Desktop\camera_fault_log.txt
+PS C:\Users\DELL> Write-Host "`n===== SAI COACHING CLASSES ====="
+
+===== SAI COACHING CLASSES =====
+PS C:\Users\DELL> Write-Host "Practical: Webcam Fault Diagnosis and Recovery"
+Practical: Webcam Fault Diagnosis and Recovery
+PS C:\Users\DELL> Write-Host "Date: $(Get-Date)"
+Date: 12/05/2026 16:45:42
+PS C:\Users\DELL> Write-Host "`n[BEFORE] Camera device status"
+
+[BEFORE] Camera device status
+PS C:\Users\DELL> Get-PnpDevice -Class Camera |
+    Format-Table Status, FriendlyName, InstanceId -AutoSize
+
+Status FriendlyName      InstanceId
+------ ------------      ----------
+OK     Integrated Webcam USB\VID_1BCF&PID_2B90&MI_00\6&12F8F2E7&0&0000
+
+
+PS C:\Users\DELL> Read-Host "`nPress Enter after recording the BEFORE state"
+
+PS C:\Users\DELL> Write-Host "`n[DURING FAULT] Disable ONLY the webcam in Device Manager."
+
+[DURING FAULT] Disable ONLY the webcam in Device Manager.
+PS C:\Users\DELL> Write-Host "Then return here."
+Then return here.
+PS C:\Users\DELL> Read-Host "Press Enter after disabling the webcam"
+
+PS C:\Users\DELL> Get-PnpDevice -Class Camera |
+    Format-Table Status, FriendlyName, InstanceId -AutoSize
+
+Status FriendlyName      InstanceId
+------ ------------      ----------
+OK     Integrated Webcam USB\VID_1BCF&PID_2B90&MI_00\6&12F8F2E7&0&0000
+
+
+PS C:\Users\DELL> Write-Host "`nOpen the Camera app and capture its error screenshot."
+
+Open the Camera app and capture its error screenshot.
+PS C:\Users\DELL> Read-Host "Press Enter after saving camera_error.png"
+
+PS C:\Users\DELL> Write-Host "`n[AFTER REPAIR] Enable the SAME webcam in Device Manager."
+
+[AFTER REPAIR] Enable the SAME webcam in Device Manager.
+PS C:\Users\DELL> Read-Host "Press Enter after enabling the webcam"
+
+PS C:\Users\DELL> Get-PnpDevice -Class Camera |
+    Format-Table Status, FriendlyName, InstanceId -AutoSize
+
+Status FriendlyName      InstanceId
+------ ------------      ----------
+OK     Integrated Webcam USB\VID_1BCF&PID_2B90&MI_00\6&12F8F2E7&0&0000
+
+
+PS C:\Users\DELL> Write-Host "`nTake a working photo using the Camera app."
+
+Take a working photo using the Camera app.
+PS C:\Users\DELL> Read-Host "Press Enter after saving camera_fixed.jpg"
+
+PS C:\Users\DELL> Write-Host "`n[FINAL VERIFICATION]"
+
+[FINAL VERIFICATION]
+PS C:\Users\DELL> Get-PnpDevice -Class Camera |
+    Format-Table Status, FriendlyName, InstanceId -AutoSize
+
+Status FriendlyName      InstanceId
+------ ------------      ----------
+OK     Integrated Webcam USB\VID_1BCF&PID_2B90&MI_00\6&12F8F2E7&0&0000
+
+
+PS C:\Users\DELL> Write-Host "`nPractical evidence folder: $Desktop"
+
+Practical evidence folder: C:\Users\DELL\Desktop
+PS C:\Users\DELL> Write-Host "Camera log: $Log"
+Camera log: C:\Users\DELL\Desktop\camera_fault_log.txt
+PS C:\Users\DELL> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261205165309
+**********************

@@ -1,0 +1,157 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261205163552
+Username: FALDU-JAIMIN-96\DELL
+RunAs User: FALDU-JAIMIN-96\DELL
+Configuration Name: 
+Machine: FALDU-JAIMIN-96 (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 9000
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\DELL\Desktop\spooler_fault_log.txt
+PS C:\Users\DELL> Write-Host "`n===== SAI COACHING CLASSES ====="
+
+===== SAI COACHING CLASSES =====
+PS C:\Users\DELL> Write-Host "Practical: Printer Not Printing Fault"
+Practical: Printer Not Printing Fault
+PS C:\Users\DELL> Write-Host "Date: $(Get-Date)"
+Date: 12/05/2026 16:35:53
+PS C:\Users\DELL> Write-Host "================================"
+================================
+PS C:\Users\DELL> # Create sample fee receipt
+PS C:\Users\DELL> @"
+SAI COACHING CLASSES
+Vadodara, Gujarat
+
+Fee Receipt No: 001
+Student Name: Demo Student
+Course: Computer Fundamentals
+Status: PAID
+
+Thank you!
+"@ | Set-Content -Path $ReceiptPath
+PS C:\Users\DELL> Write-Host "`n[STEP 1] Check Spooler before fault"
+
+[STEP 1] Check Spooler before fault
+PS C:\Users\DELL> Get-Service Spooler | Format-List Name, Status, StartType
+
+
+Name      : Spooler
+Status    : Running
+StartType : Automatic
+
+
+
+PS C:\Users\DELL> # Stop Print Spooler
+PS C:\Users\DELL> Write-Host "`n[STEP 2] Stopping Print Spooler"
+
+[STEP 2] Stopping Print Spooler
+PS C:\Users\DELL> Stop-Service Spooler -Force -ErrorAction Stop
+>> TerminatingError(Stop-Service): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Service 'Print Spooler (Spooler)' cannot be stopped due to the following error: Cannot open Spooler service on computer '.'."
+>> TerminatingError(Stop-Service): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Service 'Print Spooler (Spooler)' cannot be stopped due to the following error: Cannot open Spooler service on computer '.'."
+The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Service 'Print Spooler (Spooler)' cannot be stopped due to the following error: Cannot open Spooler service on computer '.'.
+Stop-Service : Service 'Print Spooler (Spooler)' cannot be stopped due to
+the following error: Cannot open Spooler service on computer '.'.
+At line:1 char:1
++ Stop-Service Spooler -Force -ErrorAction Stop
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.ServiceProcess.ServiceCo
+   ntroller:ServiceController) [Stop-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStopService,Microsoft.PowerShell.Com
+   mands.StopServiceCommand
+
+PS C:\Users\DELL> Get-Service Spooler | Format-List Name, Status
+
+
+Name   : Spooler
+Status : Running
+
+
+
+PS C:\Users\DELL> # Attempt printing while service is stopped
+PS C:\Users\DELL> Write-Host "`n[STEP 3] Attempt printing during fault"
+
+[STEP 3] Attempt printing during fault
+PS C:\Users\DELL> try {
+    Get-Content $ReceiptPath -Raw |
+        Out-Printer -Name $PrinterName -ErrorAction Stop
+    Write-Host "Print command submitted. Check whether printing actually succeeded."
+}
+catch {
+    Write-Host "EXPECTED PRINT FAILURE:"
+    Write-Host $_.Exception.Message
+}
+Print command submitted. Check whether printing actually succeeded.
+PS C:\Users\DELL> # Restart Print Spooler
+PS C:\Users\DELL> Write-Host "`n[STEP 4] Restarting Print Spooler"
+
+[STEP 4] Restarting Print Spooler
+PS C:\Users\DELL> Start-Service Spooler
+Start-Service : Service 'Print Spooler (Spooler)' cannot be started due to the following error: Cannot open Spooler 
+service on computer '.'.
+At line:1 char:1
++ Start-Service Spooler
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OpenError: (System.ServiceProcess.ServiceController:ServiceController) [Start-Service], 
+ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStartService,Microsoft.PowerShell.Commands.StartServiceCommand
+Start-Service : Service 'Print Spooler (Spooler)' cannot be started due to
+the following error: Cannot open Spooler service on computer '.'.
+At line:1 char:1
++ Start-Service Spooler
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OpenError: (System.ServiceProcess.ServiceCon
+   troller:ServiceController) [Start-Service], ServiceCommandException
+    + FullyQualifiedErrorId : CouldNotStartService,Microsoft.PowerShell.Co
+   mmands.StartServiceCommand
+
+PS C:\Users\DELL> Start-Sleep -Seconds 3
+PS C:\Users\DELL> Write-Host "`n[STEP 5] Check Spooler after repair"
+
+[STEP 5] Check Spooler after repair
+PS C:\Users\DELL> Get-Service Spooler | Format-List Name, Status, StartType
+
+
+Name      : Spooler
+Status    : Running
+StartType : Automatic
+
+
+
+PS C:\Users\DELL> # Retry printing
+PS C:\Users\DELL> Write-Host "`n[STEP 6] Retry printing after repair"
+
+[STEP 6] Retry printing after repair
+PS C:\Users\DELL> try {
+    Get-Content $ReceiptPath -Raw |
+        Out-Printer -Name $PrinterName -ErrorAction Stop
+
+    Write-Host "Print command submitted successfully."
+    Write-Host "Check the Microsoft Print to PDF Save dialog."
+}
+catch {
+    Write-Host "PRINT RETRY ERROR:"
+    Write-Host $_.Exception.Message
+}
+Print command submitted successfully.
+Check the Microsoft Print to PDF Save dialog.
+PS C:\Users\DELL> Write-Host "`n===== PRACTICAL COMPLETED ====="
+
+===== PRACTICAL COMPLETED =====
+PS C:\Users\DELL> Write-Host "Receipt: $ReceiptPath"
+Receipt: C:\Users\DELL\Desktop\fee_receipt_001.txt
+PS C:\Users\DELL> Write-Host "Log: $LogPath"
+Log: C:\Users\DELL\Desktop\spooler_fault_log.txt
+PS C:\Users\DELL> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261205163639
+**********************

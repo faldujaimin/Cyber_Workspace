@@ -1,0 +1,28 @@
+DR. PATEL'S RECEPTION - UPS SIZING CALCULATION
+======================================================================
+Inspection Method : Standard Baseline Rating Estimate (No Physical Labels Provided)
+Policy Constraint : Read labels only; open no device (Strictly Enforced)
+
+1. EQUIPMENT WATTAGE BREAKDOWN (TYPICAL RECEPTION DESK BASELINE)
+----------------------------------------------------------------------
+- Reception Laptop Charger (Standard 65W AC Adapter) : 65 W
+- Reception Monitor (Standard 24-inch LED Display)   : 35 W
+- Wi-Fi Router (Standard Dual-Band Wireless Router)  : 12 W
+----------------------------------------------------------------------
+Total Connected Load                                 : 112 W
+
+2. UPS VA SIZING FORMULA & CALCULATION
+----------------------------------------------------------------------
+Step 1: Base VA Calculation (Power Factor = 0.6)
+        Base VA = Total Watts / 0.6
+        Base VA = 112 W / 0.6 = 186.67 VA
+
+Step 2: Add 25% Headroom
+        Required VA = Base VA * 1.25
+        Required VA = 186.67 VA * 1.25 = 233.33 VA
+
+3. STANDARD UPS TIER SELECTION
+----------------------------------------------------------------------
+Available Tiers : 600 VA, 850 VA, 1000 VA, 1500 VA
+Calculated Need : 233.33 VA
+Selected Size   : 600 VA

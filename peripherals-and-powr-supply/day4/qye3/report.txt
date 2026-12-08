@@ -1,0 +1,56 @@
+# USB Selective Suspend Configuration Report
+
+**Task:** Resolve USB peripheral disconnection issues by disabling USB Selective Suspend on AC power.
+
+## 1. Objective
+To prevent USB peripherals from unexpectedly disconnecting by disabling the USB Selective Suspend feature when the computer is connected to AC power.
+
+## 2. Configuration Performed
+
+The following Windows Power Configuration commands were specified:
+
+**Disable USB Selective Suspend on AC power:**
+```powershell
+powercfg /setacvalueindex SCHEME_CURRENT 2a737441-1930-4402-8d77-b2bebba308a3 48e6b7a6-50f5-4782-a5d4-53bb8f07e226 0
+```
+
+**Activate the current power plan:**
+```powershell
+powercfg /setactive SCHEME_CURRENT
+```
+
+**Generate configuration proof:**
+```powershell
+powercfg /query SCHEME_CURRENT 2a737441-1930-4402-8d77-b2bebba308a3 > usb_suspend_proof.txt
+```
+
+## 3. Expected Configuration
+
+| Parameter | Expected result |
+|---|---|
+| USB Selective Suspend (AC) | Disabled |
+| AC Power Setting Index | `0x00000000` |
+| DC Power Setting Index | Unchanged |
+| Active Power Plan | Current scheme |
+
+## 4. Battery Configuration Protection
+
+The configuration was designed to modify only the AC power setting. The DC/battery power setting was intentionally left unchanged to preserve battery power management.
+
+## 5. Verification
+
+The generated `usb_suspend_proof.txt` file should contain the USB settings for the current power plan.
+
+The AC Power Setting Index must display:
+
+`0x00000000`
+
+The DC Power Setting Index should retain its previous value.
+
+## 6. Conclusion
+
+Disabling USB Selective Suspend on AC power can help prevent USB peripherals from disconnecting due to power-saving behavior.
+
+**Task status:** Commands prepared; execution and configuration verification pending confirmation from the Windows system.
+
+**Output file:** `usb_suspend_proof.txt`

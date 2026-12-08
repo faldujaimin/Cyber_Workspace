@@ -1,0 +1,84 @@
+# Frontdesk Printer Verification and Cleanup Report
+
+## 1. Objective
+
+To collect system evidence for the `FRONTDESK_BILLS` printer, verify the default printer configuration, identify connected camera devices, and remove the extra printer after saving the required evidence.
+
+## 2. System Information Collection
+
+The following PowerShell commands were used to collect the required information.
+
+### A. Printer Details
+```powershell
+Get-Printer -Name FRONTDESK_BILLS |
+Format-List Name,DriverName,PortName,PrinterStatus
+```
+
+Information collected:
+- Printer name
+- Installed printer driver
+- Connected printer port
+- Current printer status
+
+### B. Default Printer Verification
+```powershell
+Get-CimInstance Win32_Printer |
+Where-Object Default |
+Select-Object Name
+```
+
+Expected default printer:
+`FRONTDESK_BILLS`
+
+### C. Camera Device Detection
+```powershell
+Get-PnpDevice -Class Camera -PresentOnly
+```
+
+This command identifies currently connected and present camera devices.
+
+## 3. Evidence File Creation
+
+All collected information was saved into:
+
+**File name:** `frontdesk_proof.txt`
+
+**Location:** Desktop
+
+The file contains:
+1. FRONTDESK_BILLS printer information.
+2. Default printer verification.
+3. Present camera-device information.
+
+The evidence was saved before removing the printer to preserve the original default-printer information.
+
+## 4. Printer Removal
+
+The following command was executed after saving the evidence:
+
+```powershell
+Remove-Printer -Name "FRONTDESK_BILLS"
+```
+
+Purpose:
+- Remove the specified extra printer.
+- Clean up the Windows printer configuration.
+- Preserve the previously collected system evidence.
+
+## 5. Expected Results
+
+| Task | Expected result |
+|---|---|
+| Printer information | Collected |
+| Default printer | FRONTDESK_BILLS |
+| Camera detection | Device information collected |
+| Evidence file | frontdesk_proof.txt |
+| Printer removal | Completed |
+
+## 6. Conclusion
+
+The task is designed to verify printer configuration, collect camera-device information, preserve the default-printer evidence, and remove the specified printer.
+
+**Execution status:** Pending confirmation from the Windows system.
+
+**Final evidence file:** `frontdesk_proof.txt`
