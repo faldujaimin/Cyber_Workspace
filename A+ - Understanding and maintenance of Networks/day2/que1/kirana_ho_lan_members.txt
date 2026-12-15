@@ -1,0 +1,31 @@
+PATEL KIRANA MART
+HEAD OFFICE - LAN MEMBERSHIP EVIDENCE
+
+Wi-Fi Network: TopsJio_1
+
+DEVICE 1: DELL INSPIRON 5559 LAPTOP
+Connection: Wi-Fi
+IPv4 Address: 192.168.29.44
+Subnet Mask: 255.255.255.0
+Prefix Length: /24
+Default Gateway: 192.168.29.1
+
+DEVICE 2: SMARTPHONE
+Connection: Wi-Fi
+IPv4 Address: 192.168.29.57
+Subnet Mask: 255.255.255.0
+Prefix Length: /24
+Default Gateway: 192.168.29.1
+
+VERIFICATION:
+Both devices have different IPv4 addresses.
+Both devices have the same subnet mask.
+Both devices have the same default gateway.
+
+CONCLUSION:
+The laptop and smartphone are on the same local
+IPv4 network, 192.168.29.0/24.
+
+Evidence:
+Laptop: Windows ipconfig output.
+Phone: Wi-Fi network details screenshot.

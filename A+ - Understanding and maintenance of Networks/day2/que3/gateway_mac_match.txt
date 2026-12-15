@@ -1,0 +1,27 @@
+PATEL KIRANA MART
+HEAD OFFICE – GATEWAY MAC VERIFICATION
+
+Gateway IP Address: 192.168.29.1
+
+Hardware address from laptop ARP table:
+9C-D4-A6-32-E2-3E
+
+Hardware address from physical router sticker:
+Not available – Router has no accessible sticker.
+
+First three MAC pairs from ARP:
+9C-D4-A6
+
+Manufacturer comparison:
+Not possible – Physical label unavailable.
+
+Verification Result:
+INCOMPLETE – Router MAC address could not be
+independently verified against a physical label.
+
+Evidence Source:
+Windows arp -a command output.
+
+Note:
+No router label photograph was submitted because
+a physical router sticker was unavailable.

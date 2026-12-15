@@ -1,0 +1,34 @@
+HOTEL SABARMATI RESIDENCY
+FRONT DESK – ROUTER DEFAULT-SETUP CARD
+
+NETWORK CONFIGURATION
+
+Device: Dell Inspiron 5559
+Wi-Fi Adapter: Intel(R) Dual Band Wireless-AC 3160
+
+IPv4 Address: 192.168.29.44
+Subnet Mask: 255.255.255.0
+
+Default Gateway: 192.168.29.1
+DHCP Enabled: Yes
+DHCP Server: 192.168.29.1
+
+Lease Obtained:
+Tuesday, December 15, 2026 4:38:31 PM
+
+Lease Expires:
+Wednesday, December 16, 2026 2:02:24 PM
+
+Router Administration Page:
+http://192.168.29.1
+
+Screenshot Evidence:
+router_login_page.png
+
+SECURITY PRECAUTIONS:
+Router sign-in page opened for inspection only.
+No login credentials entered.
+No router settings modified.
+
+Evidence Source:
+Windows ipconfig /all command.

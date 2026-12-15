@@ -1,0 +1,18 @@
+led_or_port,idle_state,busy_state
+Power,Solid Green,Solid Green
+Internet / WAN,Solid Green,Fast Blinking Green
+2.4GHz Wi-Fi,Solid Green,Blinking Green
+5GHz Wi-Fi,Solid Green,Blinking Green
+LAN 1,Off,Off
+LAN 2,Solid Amber,Fast Blinking Amber
+LAN 3,Off,Off
+LAN 4,Off,Off
+WPS,Off,Off
+USB,Off,Off
+WAN Port (Back),Solid Green,Fast Blinking Green
+LAN Port 1 (Back),Off,Off
+LAN Port 2 (Back),Solid Green,Blinking Green
+LAN Port 3 (Back),Off,Off
+LAN Port 4 (Back),Off,Off
+Power Port (Back),Plugged In (No LED),Plugged In (No LED)
+Reset Button (Back),Recessed (No LED),Recessed (No LED)

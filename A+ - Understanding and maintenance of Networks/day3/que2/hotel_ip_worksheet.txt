@@ -1,0 +1,88 @@
+HOTEL SABARMATI RESIDENCY
+IP ADDRESSING AND SUBNET CALCULATION WORKSHEET
+
+Network Connection: Smartphone Mobile Hotspot
+Device: Dell Inspiron 5559
+Interface: Intel(R) Dual Band Wireless-AC 3160
+
+========== IP CONFIGURATION ==========
+
+IPv4 Address       : 192.168.29.44
+Subnet Mask        : 255.255.255.0
+Default Gateway    : 192.168.29.1
+DHCP Enabled       : Yes
+DHCP Server        : 192.168.29.1
+
+========== SUBNET CALCULATION ==========
+
+1. SUBNET MASK TO PREFIX
+
+Subnet Mask:
+255.255.255.0
+
+Binary:
+11111111.11111111.11111111.00000000
+
+Network bits = 24
+
+Prefix Length = /24
+
+2. TOTAL IP ADDRESSES
+
+Host bits = 32 - 24
+           = 8
+
+Total IP addresses = 2^8
+                   = 256
+
+3. USABLE HOST ADDRESSES
+
+Usable hosts = Total addresses - 2
+             = 256 - 2
+             = 254
+
+4. NETWORK ADDRESS
+
+IP Address  = 192.168.29.44
+Subnet Mask = 255.255.255.0
+
+Network Address = 192.168.29.0
+
+5. BROADCAST ADDRESS
+
+Host bits are set to 1.
+
+Broadcast Address = 192.168.29.255
+
+6. FIRST USABLE ADDRESS
+
+Network Address + 1
+192.168.29.0 + 1
+
+First Usable Address = 192.168.29.1
+
+7. LAST USABLE ADDRESS
+
+Broadcast Address - 1
+192.168.29.255 - 1
+
+Last Usable Address = 192.168.29.254
+
+========== FINAL RESULTS ==========
+
+Network Address      : 192.168.29.0
+Broadcast Address    : 192.168.29.255
+Subnet Mask          : 255.255.255.0
+Prefix Length        : /24
+Total IP Addresses   : 256
+Usable Hosts         : 254
+First Usable Address : 192.168.29.1
+Last Usable Address  : 192.168.29.254
+
+Evidence Source:
+Windows ipconfig /all output.
+
+Note:
+Calculations are based on the recorded IPv4 address
+and subnet mask. Confirm these values were captured
+while connected to the smartphone hotspot.
