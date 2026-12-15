@@ -1,0 +1,7 @@
+check_item,result,observation
+Jacket Damage,Pass,"Outer PVC jacket is smooth and intact along the entire length with no cuts, nicks, kinks, or exposed copper conductors."
+Plug Clip Intact,Pass,"Both RJ45 locking tabs are unbroken, flexible, and click securely into a standard Ethernet port."
+Wires Reaching Plug End,Pass,All 8 insulated conductors extend fully to the front end of both clear RJ45 plugs and make firm contact beneath the gold pins.
+Measured Length vs. Printed Length,Pass,"Measured physical length is 1.50 m, matching the sequential meter markings printed on the jacket (014M to 015.5M)."
+Pinout Equal on Both Ends,Pass,Verified against gurukul_pinout_record.csv: End A and End B follow the identical T568B wire color sequence from Pin 1 to Pin 8.
+Overall Verdict,Pass,All 5 physical and wiring checks passed; the straight-through Cat 6 patch cable is ready for deployment at Gurukul Coaching Institute.

@@ -1,0 +1,24 @@
+led_or_port,idle_state,busy_state
+Power (Front LED),Solid Green,Solid Green
+PON (Front LED),Solid Green,Solid Green
+LOS (Front LED),Off,Off
+Internet (Front LED),Solid Green,Fast Blinking Green
+2.4G WLAN (Front LED),Slow Blinking Green,Fast Blinking Green
+5G WLAN (Front LED),Slow Blinking Green,Fast Blinking Green
+LAN 1 (Front LED),Solid Green,Fast Blinking Green
+LAN 2 (Front LED),Off,Off
+LAN 3 (Front LED),Off,Off
+LAN 4 (Front LED),Off,Off
+TEL 1 (Front LED),Off,Off
+USB (Front LED),Off,Off
+WPS (Front LED),Off,Off
+PON Optical Port (Back),Plugged In (No Port LED),Plugged In (No Port LED)
+LAN 1 Port (Back),Solid Green / Slow Blinking Amber,Fast Blinking Green / Fast Blinking Amber
+LAN 2 Port (Back),Off (Empty),Off (Empty)
+LAN 3 Port (Back),Off (Empty),Off (Empty)
+LAN 4 Port (Back),Off (Empty),Off (Empty)
+TEL 1 RJ11 Port (Back),Off (Empty),Off (Empty)
+USB 2.0 Port (Back),Off (Empty),Off (Empty)
+12V DC Power Port (Back),Plugged In (No Port LED),Plugged In (No Port LED)
+Reset Pinhole (Back),No LED,No LED
+WLAN / WPS Button (Side),No LED,No LED

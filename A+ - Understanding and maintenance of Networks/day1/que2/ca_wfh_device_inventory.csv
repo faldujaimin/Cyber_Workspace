@@ -1,0 +1,6 @@
+device_name,role,wired_or_wifi,room,default_gateway
+ISP modem / ONT (verify whether separate),Internet termination / modem,Wired,To verify,
+Home Wi-Fi router (verify; may be combined with modem / ONT),Router / network gateway,Wired,To verify,10.114.167.149
+"Home Wi-Fi router (same box, if it provides Wi-Fi)",Wi-Fi access point,Wi-Fi,To verify,
+Dell Inspiron 5559 laptop,Personal computer,Wi-Fi,To verify,
+Personal smartphone (model not recorded),Mobile device,Wi-Fi,To verify,

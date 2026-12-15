@@ -1,0 +1,98 @@
+SHREEJI PHARMACY – BILLING PC
+NETWORK PING LADDER
+Date: 15-12-2026
+Operating System: Windows
+
+========================================
+1. LOOPBACK TEST
+========================================
+Command:
+ping 127.0.0.1 -n 4
+
+Output:
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+
+========================================
+2. OWN IP ADDRESS TEST
+========================================
+Command:
+ping 192.168.29.44 -n 4
+
+Output:
+Pinging 192.168.29.44 with 32 bytes of data:
+Reply from 192.168.29.44: bytes=32 time<1ms TTL=128
+Reply from 192.168.29.44: bytes=32 time<1ms TTL=128
+Reply from 192.168.29.44: bytes=32 time<1ms TTL=128
+Reply from 192.168.29.44: bytes=32 time<1ms TTL=128
+
+Ping statistics for 192.168.29.44:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+
+========================================
+3. DEFAULT GATEWAY TEST
+========================================
+Command:
+ping 192.168.29.1 -n 4
+
+Output:
+Pinging 192.168.29.1 with 32 bytes of data:
+Reply from 192.168.29.1: bytes=32 time=5ms TTL=64
+Reply from 192.168.29.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.29.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.29.1: bytes=32 time=2ms TTL=64
+
+Ping statistics for 192.168.29.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 5ms, Average = 2ms
+
+
+========================================
+4. INTERNET / DNS TEST
+========================================
+Command:
+ping example.com -n 4
+
+Output:
+Pinging example.com [172.66.147.243] with 32 bytes of data:
+Reply from 172.66.147.243: bytes=32 time=80ms TTL=49
+Reply from 172.66.147.243: bytes=32 time=78ms TTL=49
+Reply from 172.66.147.243: bytes=32 time=77ms TTL=49
+Reply from 172.66.147.243: bytes=32 time=93ms TTL=49
+
+Ping statistics for 172.66.147.243:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 77ms, Maximum = 93ms, Average = 82ms
+
+
+========================================
+5. RESERVED TEST ADDRESS – EXPECTED TO FAIL
+========================================
+Command:
+ping 192.0.2.1 -n 4
+
+Output:
+Pinging 192.0.2.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.0.2.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+

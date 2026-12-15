@@ -1,0 +1,75 @@
+SHREEJI PHARMACY – BILLING PC
+NETWORK FAULT TROUBLESHOOTING LOG
+
+Date: 15-12-2026
+Network: Phone Mobile Hotspot
+Test system: Windows Laptop
+Gateway: 192.168.29.1
+
+==================================================
+PART A – MOBILE DATA OFF
+==================================================
+
+Phone hotspot: ON
+Phone mobile data: OFF
+
+1. GATEWAY CONNECTIVITY TEST
+
+Command:
+ping 192.168.29.1 -n 4
+
+Output:
+Pinging 192.168.29.1 with 32 bytes of data:
+PING: transmit failed. General failure.
+Reply from 10.114.167.149: Destination net unreachable.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.29.1:
+    Packets: Sent = 4, Received = 1, Lost = 3 (75% loss),
+
+
+2. INTERNET CONNECTIVITY TEST
+
+Command:
+ping example.com -n 4
+
+Output:
+Ping request could not find host example.com. Please check the name and try again.
+
+
+3. DNS RESOLUTION TEST
+
+Command:
+nslookup example.com
+
+Output:
+Server:  UnKnown
+Address:  10.114.167.149
+
+*** UnKnown can't find example.com: Query refused
+
+
+==================================================
+PART B – MOBILE DATA RESTORED
+==================================================
+
+Phone hotspot: ON
+Phone mobile data: ON
+
+4. INTERNET CONNECTIVITY RETEST
+
+Command:
+ping example.com -n 4
+
+Output:
+Pinging example.com [172.66.147.243] with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 172.66.147.243:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+

@@ -1,0 +1,4 @@
+cable_type,category_or_marking,shielded,connector,joins_what_to_what,tool_to_re-terminate
+Fiber Optic Patch Cord,Single-Mode G.657.A2 LSZH Yellow Jacket,No,SC/APC (Green) to SC/APC (Green),Wall Fiber Termination Box (FTB) to ONT/Router PON Port,Fusion Splicer and Precision Fiber Cleaver
+Ethernet Patch Cable,CAT6 UTP 24AWG 4-Pair PVC,No (UTP),RJ45 (8P8C) to RJ45 (8P8C),ONT/Router LAN 1 Port to Desktop PC Ethernet Port,RJ45 Modular Crimping Tool and Cable Jacket Stripper
+Coaxial Cable,RG6 75 Ohm Quad-Shield,Yes (Aluminum Foil and Braided Shield),F-Type Male Compression Connector,Wall Cable Outlet to TV Set-Top Box,Coaxial Compression Tool and Rotary Coax Stripper
