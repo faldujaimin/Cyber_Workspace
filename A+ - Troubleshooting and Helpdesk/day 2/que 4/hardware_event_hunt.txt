@@ -1,0 +1,33 @@
+Command: Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='disk','Microsoft-Windows-WHEA-Logger','Microsoft-Windows-Kernel-Power';StartTime=(Get-Date).AddDays(-30)} -ErrorAction SilentlyContinue | Group-Object ProviderName,Id | Select-Object Count,Name
+Captured: 2026-12-28 (30-day lookback)
+Log Policy: Read-only (no event logs cleared)
+
+Count Name
+----- ----
+  169 Microsoft-Windows-Kernel-Power, 521
+   86 Microsoft-Windows-Kernel-Power, 172
+  258 Microsoft-Windows-Kernel-Power, 125
+   82 Microsoft-Windows-Kernel-Power, 577
+   82 Microsoft-Windows-Kernel-Power, 109
+  155 Microsoft-Windows-Kernel-Power, 105
+   19 Microsoft-Windows-Kernel-Power, 524
+   22 Microsoft-Windows-Kernel-Power, 566
+    5 Microsoft-Windows-Kernel-Power, 131
+    5 Microsoft-Windows-Kernel-Power, 107
+    5 Microsoft-Windows-Kernel-Power, 42
+    4 Microsoft-Windows-Kernel-Power, 41
+    1 Microsoft-Windows-Kernel-Power, 40
+
+Total events: 893
+Providers with 0 events: disk, Microsoft-Windows-WHEA-Logger
+
+Kernel-Power ID 41 (Unclean Restart) Details:
+- 12/05/2026 6:36:13 PM | BugcheckCode: 0 | TargetLIDState: 134409488295439361
+- 12/08/2026 4:47:39 PM | BugcheckCode: 0 | PowerButtonTimestamp: 0
+- 12/18/2026 7:06:13 AM | BugcheckCode: 0 | TargetLIDState: 134420278171779544 (prior unexpected shutdown EventLog 6008 at 6:03:32 AM)
+- 12/18/2026 12:03:58 PM | BugcheckCode: 0 | PowerButtonTimestamp: 0 (prior unexpected shutdown EventLog 6008 at 11:24:11 AM)
+
+Correlation Notes (Dec 18, 2026 window):
+- No BSOD/minidump records found; BugcheckCode is 0 across all 4 ID 41 entries.
+- Firmware CPU speed throttling observed at 8:10:26 AM (Kernel-Processor-Power ID 37, processors 0-3, 2s).
+- Secondary non-fatal entries: Service Control Manager 7000 (Wondershare InstallAssist, WirelessBackupService, ElevationService), rt640x64 link disconnects, WLAN AutoConfig 4003, DNS-Client 1023/1014, BTHUSB 34, LsaSrv 6155, Hyper-V-Hypervisor 167 / Kernel-Boot 124, DistributedCOM 10016, TPM-WMI 1801 (Dell BIOS 1.9.0, SKU 06B2).

@@ -1,0 +1,10 @@
+﻿Files in mehta_rao_diag:
+- recent_errors.txt — Get-WinEvent (System Level 1,2, last 7 days)
+
+Summary:
+CPU: CHECK — "<file missing>"
+RAM: CHECK — "<file missing>"
+Storage: CHECK — "<file missing>"
+Display: CHECK — "<file missing>"
+Events: OK — "Id : 1801"
+PSU voltage: LAB ONLY - multimeter, not tested at home

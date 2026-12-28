@@ -1,0 +1,8 @@
+=== NightOwl Connect — Shift Handover (Shift B to Shift C) ===
+Client: NightOwl Connect (Gandhinagar)
+Source Workbook: nightowl_tickets.xlsx (verified from nightowl_tickets.xlsx, Sheet: Tickets)
+Summary Verification: Total Tickets = 6 | Resolved = 4 | SLA Breaches = 2 (P1: 1, P2: 1, P3: 0)
+Note: Summary sheet formulas are present in the workbook; cached values were not pre-calculated by openpyxl (None), so counts above are computed directly from Tickets + SLA.
+Unresolved Tickets (Empty Resolved_At):
+- Ticket_ID: NO-105 | Priority: P3 | SLA_Due: 2026-12-29 15:20 | Next_Diagnostic: Get-WinEvent -FilterHashtable @{LogName='System';Id=41,1074,6008;StartTime=(Get-Date).AddDays(-30)} -ErrorAction SilentlyContinue | Group-Object Id | Select-Object Count,Name (check for power/bus resets alongside USB checks)
+- Ticket_ID: NO-106 | Priority: P3 | SLA_Due: 2026-12-29 23:00 | Next_Diagnostic: chkdsk C: && Get-PhysicalDisk | Get-StorageReliabilityCounter | Format-List Temperature,Wear,ReadErrorsTotal,WriteErrorsTotal,PowerOnHours

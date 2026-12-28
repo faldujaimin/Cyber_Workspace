@@ -1,0 +1,14 @@
+﻿
+
+FriendlyName      : POWER X SS1000
+MediaType         : SSD
+HealthStatus      : Healthy
+OperationalStatus : OK
+
+FriendlyName      : ST2000LM003 HN-M201RAD
+MediaType         : HDD
+HealthStatus      : Healthy
+OperationalStatus : OK
+
+
+

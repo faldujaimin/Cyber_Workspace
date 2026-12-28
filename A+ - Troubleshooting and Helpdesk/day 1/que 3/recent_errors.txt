@@ -1,0 +1,161 @@
+﻿Command: Get-WinEvent -FilterHashtable @{LogName='System';Level=1,2;StartTime=(Get-Date).AddDays(-7)} -MaxEvents 20
+Captured: 2026-12-28 17:02:23 +05:30
+
+
+
+TimeCreated      : 12/28/2026 4:51:16 PM
+Id               : 1801
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-TPM-WMI
+Message          : Secure Boot CA/keys need to be updated. This device signature information is included here.
+                   DeviceAttributes: FirmwareManufacturer:Dell Inc.;FirmwareVersion:1.9.0;OEMManufacturerName:Dell 
+                   Inc.;OEMModelSKU:06B2;OSArchitecture:amd64;
+                   BucketId: a76a9c670a8c139d3d783551a435fd5c4948f898d8acc23f9a05a65c1db5021d
+                   BucketConfidenceLevel: 
+                   UpdateType: 0
+                   HResult: The operation completed successfully.
+
+TimeCreated      : 12/28/2026 4:46:07 PM
+Id               : 7000
+LevelDisplayName : Error
+ProviderName     : Service Control Manager
+Message          : The Wondershare InstallAssist service failed to start due to the following error: 
+                   The system cannot find the file specified.
+
+TimeCreated      : 12/28/2026 4:46:07 PM
+Id               : 7000
+LevelDisplayName : Error
+ProviderName     : Service Control Manager
+Message          : The WirelessBackupService service failed to start due to the following error: 
+                   The system cannot find the file specified.
+
+TimeCreated      : 12/28/2026 4:46:07 PM
+Id               : 7000
+LevelDisplayName : Error
+ProviderName     : Service Control Manager
+Message          : The ElevationService service failed to start due to the following error: 
+                   The system cannot find the file specified.
+
+TimeCreated      : 12/28/2026 4:45:39 PM
+Id               : 124
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-Kernel-Boot
+Message          : The virtualization-based security enablement policy check at phase 6 failed with status: Unknown 
+                   NTSTATUS Error code: 0xc000ffff
+
+TimeCreated      : 12/28/2026 3:59:08 PM
+Id               : 10010
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DistributedCOM
+Message          : The server {FD06603A-2BDF-4BB1-B7DF-5DC68F353601} did not register with DCOM within the required 
+                   timeout.
+
+TimeCreated      : 12/28/2026 3:59:08 PM
+Id               : 10010
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DistributedCOM
+Message          : The server {FD06603A-2BDF-4BB1-B7DF-5DC68F353601} did not register with DCOM within the required 
+                   timeout.
+
+TimeCreated      : 12/28/2026 3:59:08 PM
+Id               : 10010
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DistributedCOM
+Message          : The server {FD06603A-2BDF-4BB1-B7DF-5DC68F353601} did not register with DCOM within the required 
+                   timeout.
+
+TimeCreated      : 12/28/2026 3:51:19 PM
+Id               : 1023
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DNS-Client
+Message          : Name resolution policy table has been corrupted. DNS resolution will fail until it is fixed. 
+                   Contact your network administrator. For more information: read policy table for rule 
+                   {BCC34BA6-027C-4754-AF9B-C4F6C23CF2AD} failed with error 0x57
+
+TimeCreated      : 12/28/2026 3:51:19 PM
+Id               : 1023
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DNS-Client
+Message          : Name resolution policy table has been corrupted. DNS resolution will fail until it is fixed. 
+                   Contact your network administrator. For more information: read policy table for rule 
+                   {BCC34BA6-027C-4754-AF9B-C4F6C23CF2AD} failed with error 0x57
+
+TimeCreated      : 12/28/2026 3:51:19 PM
+Id               : 1023
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DNS-Client
+Message          : Name resolution policy table has been corrupted. DNS resolution will fail until it is fixed. 
+                   Contact your network administrator. For more information: read policy table for rule 
+                   {BCC34BA6-027C-4754-AF9B-C4F6C23CF2AD} failed with error 0x57
+
+TimeCreated      : 12/28/2026 3:51:19 PM
+Id               : 1023
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DNS-Client
+Message          : Name resolution policy table has been corrupted. DNS resolution will fail until it is fixed. 
+                   Contact your network administrator. For more information: read policy table for rule 
+                   {BCC34BA6-027C-4754-AF9B-C4F6C23CF2AD} failed with error 0x57
+
+TimeCreated      : 12/28/2026 2:14:40 PM
+Id               : 7034
+LevelDisplayName : Error
+ProviderName     : Service Control Manager
+Message          : The Bonjour Service service terminated unexpectedly.  It has done this 1 time(s).
+
+TimeCreated      : 12/28/2026 1:23:33 PM
+Id               : 1801
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-TPM-WMI
+Message          : Secure Boot CA/keys need to be updated. This device signature information is included here.
+                   DeviceAttributes: FirmwareManufacturer:Dell Inc.;FirmwareVersion:1.9.0;OEMManufacturerName:Dell 
+                   Inc.;OEMModelSKU:06B2;OSArchitecture:amd64;
+                   BucketId: a76a9c670a8c139d3d783551a435fd5c4948f898d8acc23f9a05a65c1db5021d
+                   BucketConfidenceLevel: 
+                   UpdateType: 0
+                   HResult: The operation completed successfully.
+
+TimeCreated      : 12/28/2026 1:18:20 PM
+Id               : 7000
+LevelDisplayName : Error
+ProviderName     : Service Control Manager
+Message          : The ElevationService service failed to start due to the following error: 
+                   The system cannot find the file specified.
+
+TimeCreated      : 12/28/2026 1:18:20 PM
+Id               : 7000
+LevelDisplayName : Error
+ProviderName     : Service Control Manager
+Message          : The Wondershare InstallAssist service failed to start due to the following error: 
+                   The system cannot find the file specified.
+
+TimeCreated      : 12/28/2026 1:18:20 PM
+Id               : 7000
+LevelDisplayName : Error
+ProviderName     : Service Control Manager
+Message          : The WirelessBackupService service failed to start due to the following error: 
+                   The system cannot find the file specified.
+
+TimeCreated      : 12/28/2026 1:17:55 PM
+Id               : 124
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-Kernel-Boot
+Message          : The virtualization-based security enablement policy check at phase 6 failed with status: Unknown 
+                   NTSTATUS Error code: 0xc000ffff
+
+TimeCreated      : 12/27/2026 11:20:08 PM
+Id               : 10010
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DistributedCOM
+Message          : The server {FD06603A-2BDF-4BB1-B7DF-5DC68F353601} did not register with DCOM within the required 
+                   timeout.
+
+TimeCreated      : 12/27/2026 11:20:08 PM
+Id               : 10010
+LevelDisplayName : Error
+ProviderName     : Microsoft-Windows-DistributedCOM
+Message          : The server {FD06603A-2BDF-4BB1-B7DF-5DC68F353601} did not register with DCOM within the required 
+                   timeout.
+
+
+
+

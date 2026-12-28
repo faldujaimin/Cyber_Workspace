@@ -1,0 +1,56 @@
+﻿=== Display Devices ===
+> Display Devices
+  ---------------
+             Card name: Intel(R) HD Graphics 520
+          Manufacturer: Intel Corporation
+             Chip type: Intel(R) HD Graphics Family
+              DAC type: Internal
+           Device Type: Full Device (POST)
+            Device Key: Enum\PCI\VEN_8086&DEV_1916&SUBSYS_06B21028&REV_07
+         Device Status: 0180200A [DN_DRIVER_LOADED|DN_STARTED|DN_DISABLEABLE|DN_NT_ENUMERATOR|DN_NT_DRIVER] 
+   Device Problem Code: No Problem
+   Driver Problem Code: Unknown
+        Display Memory: Unknown
+      Dedicated Memory: n/a
+         Shared Memory: n/a
+          Current Mode: 1920 x 1080 (32 bit) (60Hz)
+           HDR Support: Not Supported
+      Display Topology: Internal
+   Display Color Space: Unknown
+       Color Primaries: Unknown
+     Display Luminance: Unknown
+          Monitor Name: Generic PnP Monitor
+         Monitor Model: 
+            Monitor Id: 
+           Native Mode: 
+           Output Type: 
+  Monitor Capabilities: HDR Not Supported
+  Display Pixel Format: DISPLAYCONFIG_PIXELFORMAT_32BPP
+        Advanced Color: Not Supported
+           Driver Name: C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_51f685305808e3a5\igdumdim64.d
+ll,C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_51f685305808e3a5\igd10iumd64.dll,C:\Windows\System
+32\DriverStore\FileRepository\iigd_dch.inf_amd64_51f685305808e3a5\igd10iumd64.dll,C:\Windows\System32\DriverStore\FileR
+epository\iigd_dch.inf_amd64_51f685305808e3a5\igd12umd64.dll
+   Driver File Version: Unknown (Unknown)
+        Driver Version: 31.0.101.2111
+           DDI Version: Unknown
+        Feature Levels: Unknown
+          Driver Model: WDDM 2.1
+   Hardware Scheduling: DriverSupportState:AlwaysOff Enabled:False 
+           Displayable: Not Supported
+
+=== Notes ===
+
+
+=== 30-Day Display Events ===
+TimeCreated : 12/27/2026 4:20:14 PM
+Id          : 4101
+Message     : Display driver igfx stopped responding and has successfully recovered.
+
+TimeCreated : 12/25/2026 3:29:05 PM
+Id          : 4101
+Message     : Display driver igfx stopped responding and has successfully recovered.
+
+TimeCreated : 12/23/2026 12:46:06 PM
+Id          : 4101
+Message     : Display driver igfx stopped responding and has successfully recovered.
