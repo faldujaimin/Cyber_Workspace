@@ -1,0 +1,61 @@
+﻿=== Gyan Setu Classes — Read-Only Boot-Chain Proof ===
+Captured: 2026-12-28 17:31:50 +05:30
+
+--- Get-Disk ---
+
+Number FriendlyName           PartitionStyle
+------ ------------           --------------
+     0 POWER X SS1000         GPT           
+     1 ST2000LM003 HN-M201RAD GPT
+
+--- Get-Partition ---
+
+DiskNumber PartitionNumber Type              Size
+---------- --------------- ----              ----
+         0               1 System       104857600
+         0               2 Reserved      16777216
+         0               3 Basic     254909390336
+         0               4 Recovery    1025507328
+         1               1 System       524288000
+         1               2 Reserved     134217728
+         1               3 Basic    1001084339712
+         1               4 Recovery     870318080
+         1               5 Basic     492696502272
+         1               6 Basic     276935213056
+         1               7 Basic     228149166080
+
+--- bcdedit /enum ---
+
+Windows Boot Manager
+--------------------
+identifier              {bootmgr}
+device                  partition=\Device\HarddiskVolume1
+path                    \EFI\Microsoft\Boot\bootmgfw.efi
+description             Windows Boot Manager
+locale                  en-US
+inherit                 {globalsettings}
+default                 {current}
+resumeobject            {bc127d66-1e14-11ee-a9cc-b3bd2ce1df79}
+displayorder            {current}
+toolsdisplayorder       {memdiag}
+timeout                 5
+
+Windows Boot Loader
+-------------------
+identifier              {current}
+device                  partition=C:
+path                    \WINDOWS\system32\winload.efi
+description             Windows 11
+locale                  en-US
+inherit                 {bootloadersettings}
+recoverysequence        {bc127d69-1e14-11ee-a9cc-b3bd2ce1df79}
+displaymessageoverride  Recovery
+recoveryenabled         Yes
+isolatedcontext         Yes
+allowedinmemorysettings 0x15000075
+osdevice                partition=C:
+systemroot              \WINDOWS
+resumeobject            {bc127d66-1e14-11ee-a9cc-b3bd2ce1df79}
+nx                      OptIn
+bootmenupolicy          Standard
+hypervisorlaunchtype    Auto

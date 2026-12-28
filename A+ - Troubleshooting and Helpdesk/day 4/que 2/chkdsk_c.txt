@@ -1,0 +1,569 @@
+﻿The type of the file system is NTFS.
+Volume label is New volume .
+
+WARNING!  /F parameter not specified.
+Running CHKDSK in read-only mode.
+
+Stage 1: Examining basic file system structure ...
+Progress: 0 of 1869312 done; Stage:  0%; Total:  0%; ETA:   1:29:52    
+Progress: 5377 of 1869312 done; Stage:  0%; Total:  0%; ETA:   1:29:47 .  
+Progress: 13456 of 1869312 done; Stage:  0%; Total:  0%; ETA:   1:29:39 .. 
+Progress: 20927 of 1869312 done; Stage:  1%; Total:  0%; ETA:   0:06:01 ...
+Progress: 29326 of 1869312 done; Stage:  1%; Total:  0%; ETA:   0:05:50    
+Progress: 36609 of 1869312 done; Stage:  1%; Total:  0%; ETA:   0:05:53 .  
+Progress: 43614 of 1869312 done; Stage:  2%; Total:  0%; ETA:   0:05:58 .. 
+Progress: 51420 of 1869312 done; Stage:  2%; Total:  0%; ETA:   0:05:55 ...
+Progress: 52353 of 1869312 done; Stage:  2%; Total:  0%; ETA:   0:06:29    
+Progress: 52740 of 1869312 done; Stage:  2%; Total:  1%; ETA:   0:07:15 .  
+Progress: 54698 of 1869312 done; Stage:  2%; Total:  1%; ETA:   0:07:42 .. 
+Progress: 61476 of 1869312 done; Stage:  3%; Total:  1%; ETA:   0:07:27 ...
+Progress: 70857 of 1869312 done; Stage:  3%; Total:  1%; ETA:   0:07:07    
+Progress: 78593 of 1869312 done; Stage:  4%; Total:  1%; ETA:   0:06:53 .  
+Progress: 87311 of 1869312 done; Stage:  4%; Total:  1%; ETA:   0:06:43 .. 
+Progress: 96103 of 1869312 done; Stage:  5%; Total:  1%; ETA:   0:06:31 ...
+Progress: 105064 of 1869312 done; Stage:  5%; Total:  2%; ETA:   0:06:22    
+Progress: 115499 of 1869312 done; Stage:  6%; Total:  2%; ETA:   0:06:11 .  
+Progress: 121351 of 1869312 done; Stage:  6%; Total:  2%; ETA:   0:06:11 .. 
+Progress: 127745 of 1869312 done; Stage:  6%; Total:  2%; ETA:   0:06:12 ...
+Progress: 130561 of 1869312 done; Stage:  6%; Total:  2%; ETA:   0:06:20    
+Progress: 137598 of 1869312 done; Stage:  7%; Total:  2%; ETA:   0:06:17 .  
+Progress: 143355 of 1869312 done; Stage:  7%; Total:  2%; ETA:   0:06:19 .. 
+Progress: 148993 of 1869312 done; Stage:  7%; Total:  2%; ETA:   0:06:19 ...
+Progress: 155903 of 1869312 done; Stage:  8%; Total:  3%; ETA:   0:06:19    
+Progress: 162525 of 1869312 done; Stage:  8%; Total:  3%; ETA:   0:06:17 .  
+Progress: 172545 of 1869312 done; Stage:  9%; Total:  3%; ETA:   0:06:09 .. 
+Progress: 179407 of 1869312 done; Stage:  9%; Total:  3%; ETA:   0:06:09 ...
+Progress: 183418 of 1869312 done; Stage:  9%; Total:  3%; ETA:   0:06:14    
+Progress: 188673 of 1869312 done; Stage: 10%; Total:  3%; ETA:   0:06:15 .  
+Progress: 194258 of 1869312 done; Stage: 10%; Total:  3%; ETA:   0:06:16 .. 
+Progress: 200099 of 1869312 done; Stage: 10%; Total:  3%; ETA:   0:06:16 ...
+Progress: 202497 of 1869312 done; Stage: 10%; Total:  4%; ETA:   0:06:20    
+Progress: 206140 of 1869312 done; Stage: 11%; Total:  4%; ETA:   0:06:23 .  
+Progress: 213577 of 1869312 done; Stage: 11%; Total:  4%; ETA:   0:06:19 .. 
+Progress: 217684 of 1869312 done; Stage: 11%; Total:  4%; ETA:   0:06:22 ...
+Progress: 223411 of 1869312 done; Stage: 11%; Total:  4%; ETA:   0:06:20    
+Progress: 227209 of 1869312 done; Stage: 12%; Total:  4%; ETA:   0:06:24 .  
+Progress: 234008 of 1869312 done; Stage: 12%; Total:  4%; ETA:   0:06:22 .. 
+Progress: 240550 of 1869312 done; Stage: 12%; Total:  4%; ETA:   0:06:20 ...
+Progress: 252758 of 1869312 done; Stage: 13%; Total:  5%; ETA:   0:06:12    
+Progress: 261377 of 1869312 done; Stage: 13%; Total:  5%; ETA:   0:06:08 .  
+Progress: 273409 of 1869312 done; Stage: 14%; Total:  5%; ETA:   0:06:01 .. 
+Progress: 283917 of 1869312 done; Stage: 15%; Total:  5%; ETA:   0:05:55 ...
+Progress: 284570 of 1869312 done; Stage: 15%; Total:  5%; ETA:   0:06:01    
+Progress: 293633 of 1869312 done; Stage: 15%; Total:  5%; ETA:   0:05:58 .  
+Progress: 305413 of 1869312 done; Stage: 16%; Total:  6%; ETA:   0:05:53 .. 
+Progress: 318907 of 1869312 done; Stage: 17%; Total:  6%; ETA:   0:05:45 ...
+Progress: 331777 of 1869312 done; Stage: 17%; Total:  6%; ETA:   0:05:39    
+Progress: 345031 of 1869312 done; Stage: 18%; Total:  6%; ETA:   0:05:33 .  
+Progress: 355751 of 1869312 done; Stage: 19%; Total:  7%; ETA:   0:05:31 .. 
+Progress: 366310 of 1869312 done; Stage: 19%; Total:  7%; ETA:   0:05:26 ...
+Progress: 381563 of 1869312 done; Stage: 20%; Total:  7%; ETA:   0:05:19    
+Progress: 391158 of 1869312 done; Stage: 20%; Total:  7%; ETA:   0:05:18 .  
+Progress: 400802 of 1869312 done; Stage: 21%; Total:  7%; ETA:   0:05:15 .. 
+Progress: 407809 of 1869312 done; Stage: 21%; Total:  7%; ETA:   0:05:15 ...
+Progress: 415331 of 1869312 done; Stage: 22%; Total:  8%; ETA:   0:05:15    
+Progress: 421541 of 1869312 done; Stage: 22%; Total:  8%; ETA:   0:05:15 .  
+Progress: 429870 of 1869312 done; Stage: 22%; Total:  8%; ETA:   0:05:15 .. 
+Progress: 439537 of 1869312 done; Stage: 23%; Total:  8%; ETA:   0:05:13 ...
+Progress: 449789 of 1869312 done; Stage: 24%; Total:  8%; ETA:   0:05:10    
+Progress: 460801 of 1869312 done; Stage: 24%; Total:  8%; ETA:   0:05:08 .  
+Progress: 469080 of 1869312 done; Stage: 25%; Total:  9%; ETA:   0:05:07 .. 
+Progress: 475683 of 1869312 done; Stage: 25%; Total:  9%; ETA:   0:05:07 ...
+Progress: 477330 of 1869312 done; Stage: 25%; Total:  9%; ETA:   0:05:10    
+Progress: 483585 of 1869312 done; Stage: 25%; Total:  9%; ETA:   0:05:11 .  
+Progress: 493424 of 1869312 done; Stage: 26%; Total:  9%; ETA:   0:05:10 .. 
+Progress: 502785 of 1869312 done; Stage: 26%; Total:  9%; ETA:   0:05:08 ...
+Progress: 512486 of 1869312 done; Stage: 27%; Total:  9%; ETA:   0:05:07    
+Progress: 521860 of 1869312 done; Stage: 27%; Total: 10%; ETA:   0:05:05 .  
+Progress: 531201 of 1869312 done; Stage: 28%; Total: 10%; ETA:   0:05:03 .. 
+Progress: 542977 of 1869312 done; Stage: 29%; Total: 10%; ETA:   0:05:00 ...
+Progress: 553729 of 1869312 done; Stage: 29%; Total: 10%; ETA:   0:04:57    
+Progress: 563460 of 1869312 done; Stage: 30%; Total: 10%; ETA:   0:04:55 .  
+Progress: 573444 of 1869312 done; Stage: 30%; Total: 11%; ETA:   0:04:54 .. 
+Progress: 580557 of 1869312 done; Stage: 31%; Total: 11%; ETA:   0:04:54 ...
+Progress: 583743 of 1869312 done; Stage: 31%; Total: 11%; ETA:   0:04:54    
+Progress: 588935 of 1869312 done; Stage: 31%; Total: 11%; ETA:   0:04:56 .  
+Progress: 599827 of 1869312 done; Stage: 32%; Total: 11%; ETA:   0:04:54 .. 
+Progress: 612146 of 1869312 done; Stage: 32%; Total: 11%; ETA:   0:04:52 ...
+Progress: 621300 of 1869312 done; Stage: 33%; Total: 12%; ETA:   0:04:51    
+Progress: 630646 of 1869312 done; Stage: 33%; Total: 12%; ETA:   0:04:49 .  
+Progress: 640011 of 1869312 done; Stage: 34%; Total: 12%; ETA:   0:04:48 .. 
+Progress: 651265 of 1869312 done; Stage: 34%; Total: 12%; ETA:   0:04:46 ...
+Progress: 660089 of 1869312 done; Stage: 35%; Total: 12%; ETA:   0:04:46    
+Progress: 671842 of 1869312 done; Stage: 35%; Total: 13%; ETA:   0:04:44 .  
+Progress: 685759 of 1869312 done; Stage: 36%; Total: 13%; ETA:   0:04:41 .. 
+Progress: 698149 of 1869312 done; Stage: 37%; Total: 13%; ETA:   0:04:38 ...
+Progress: 707179 of 1869312 done; Stage: 37%; Total: 13%; ETA:   0:04:38    
+Progress: 717057 of 1869312 done; Stage: 38%; Total: 13%; ETA:   0:04:36 .  
+Progress: 726734 of 1869312 done; Stage: 38%; Total: 14%; ETA:   0:04:35 .. 
+Progress: 737634 of 1869312 done; Stage: 39%; Total: 14%; ETA:   0:04:33 ...
+Progress: 750450 of 1869312 done; Stage: 40%; Total: 14%; ETA:   0:04:31    
+Progress: 765953 of 1869312 done; Stage: 40%; Total: 14%; ETA:   0:04:28 .  
+Progress: 776979 of 1869312 done; Stage: 41%; Total: 14%; ETA:   0:04:27 .. 
+Progress: 786433 of 1869312 done; Stage: 42%; Total: 15%; ETA:   0:04:25 ...
+Progress: 796488 of 1869312 done; Stage: 42%; Total: 15%; ETA:   0:04:23    
+Progress: 806670 of 1869312 done; Stage: 43%; Total: 15%; ETA:   0:04:22 .  
+Progress: 821997 of 1869312 done; Stage: 43%; Total: 15%; ETA:   0:04:19 .. 
+Progress: 837633 of 1869312 done; Stage: 44%; Total: 16%; ETA:   0:04:17 ...
+Progress: 851457 of 1869312 done; Stage: 45%; Total: 16%; ETA:   0:04:14    
+Progress: 857216 of 1869312 done; Stage: 45%; Total: 16%; ETA:   0:04:12 .  
+Progress: 865125 of 1869312 done; Stage: 46%; Total: 16%; ETA:   0:04:14 .. 
+Progress: 876987 of 1869312 done; Stage: 46%; Total: 16%; ETA:   0:04:12 ...
+Progress: 890625 of 1869312 done; Stage: 47%; Total: 17%; ETA:   0:04:11    
+Progress: 904095 of 1869312 done; Stage: 48%; Total: 17%; ETA:   0:04:07 .  
+Progress: 920577 of 1869312 done; Stage: 49%; Total: 17%; ETA:   0:04:04 .. 
+Progress: 932353 of 1869312 done; Stage: 49%; Total: 18%; ETA:   0:04:03 ...
+Progress: 946177 of 1869312 done; Stage: 50%; Total: 18%; ETA:   0:04:01    
+Progress: 957616 of 1869312 done; Stage: 51%; Total: 18%; ETA:   0:03:59 .  
+Progress: 972801 of 1869312 done; Stage: 52%; Total: 18%; ETA:   0:03:58 .. 
+Progress: 985132 of 1869312 done; Stage: 52%; Total: 18%; ETA:   0:03:56 ...
+Progress: 997370 of 1869312 done; Stage: 53%; Total: 19%; ETA:   0:03:55    
+Progress: 1007575 of 1869312 done; Stage: 53%; Total: 19%; ETA:   0:03:55 .  
+Progress: 1023231 of 1869312 done; Stage: 54%; Total: 19%; ETA:   0:03:51 .. 
+Progress: 1035771 of 1869312 done; Stage: 55%; Total: 19%; ETA:   0:03:50 ...
+Progress: 1047041 of 1869312 done; Stage: 56%; Total: 20%; ETA:   0:03:50    
+Progress: 1058305 of 1869312 done; Stage: 56%; Total: 20%; ETA:   0:03:48 .  
+Progress: 1068738 of 1869312 done; Stage: 57%; Total: 20%; ETA:   0:03:47 .. 
+Progress: 1080314 of 1869312 done; Stage: 57%; Total: 20%; ETA:   0:03:47 ...
+Progress: 1091700 of 1869312 done; Stage: 58%; Total: 21%; ETA:   0:03:45    
+Progress: 1103611 of 1869312 done; Stage: 59%; Total: 21%; ETA:   0:03:43 .  
+Progress: 1115119 of 1869312 done; Stage: 59%; Total: 21%; ETA:   0:03:43 .. 
+Progress: 1124900 of 1869312 done; Stage: 60%; Total: 21%; ETA:   0:03:42 ...
+Progress: 1135318 of 1869312 done; Stage: 60%; Total: 21%; ETA:   0:03:42    
+Progress: 1148929 of 1869312 done; Stage: 61%; Total: 22%; ETA:   0:03:40 .  
+Progress: 1163133 of 1869312 done; Stage: 62%; Total: 22%; ETA:   0:03:39 .. 
+Progress: 1178853 of 1869312 done; Stage: 63%; Total: 22%; ETA:   0:03:37 ...
+Progress: 1193960 of 1869312 done; Stage: 63%; Total: 22%; ETA:   0:03:35    
+Progress: 1208683 of 1869312 done; Stage: 64%; Total: 23%; ETA:   0:03:34 .  
+Progress: 1225275 of 1869312 done; Stage: 65%; Total: 23%; ETA:   0:03:32 .. 
+Progress: 1241857 of 1869312 done; Stage: 66%; Total: 23%; ETA:   0:03:29 ...
+Progress: 1264053 of 1869312 done; Stage: 67%; Total: 24%; ETA:   0:03:26    
+Progress: 1284346 of 1869312 done; Stage: 68%; Total: 24%; ETA:   0:03:24 .  
+Progress: 1302801 of 1869312 done; Stage: 69%; Total: 24%; ETA:   0:03:23 .. 
+Progress: 1326672 of 1869312 done; Stage: 70%; Total: 25%; ETA:   0:03:19 ...
+Progress: 1342297 of 1869312 done; Stage: 71%; Total: 25%; ETA:   0:03:18    
+Progress: 1358593 of 1869312 done; Stage: 72%; Total: 25%; ETA:   0:03:16 .  
+Progress: 1374915 of 1869312 done; Stage: 73%; Total: 26%; ETA:   0:03:15 .. 
+Progress: 1390087 of 1869312 done; Stage: 74%; Total: 26%; ETA:   0:03:13 ...
+Progress: 1406041 of 1869312 done; Stage: 75%; Total: 26%; ETA:   0:03:11    
+Progress: 1421888 of 1869312 done; Stage: 76%; Total: 27%; ETA:   0:03:10 .  
+Progress: 1435859 of 1869312 done; Stage: 76%; Total: 27%; ETA:   0:03:08 .. 
+Progress: 1452200 of 1869312 done; Stage: 77%; Total: 27%; ETA:   0:03:07 ...
+Progress: 1467946 of 1869312 done; Stage: 78%; Total: 27%; ETA:   0:03:07    
+Progress: 1482180 of 1869312 done; Stage: 79%; Total: 28%; ETA:   0:03:05 .  
+Progress: 1501066 of 1869312 done; Stage: 80%; Total: 28%; ETA:   0:03:03 .. 
+Progress: 1524737 of 1869312 done; Stage: 81%; Total: 28%; ETA:   0:03:00 ...
+Progress: 1549965 of 1869312 done; Stage: 82%; Total: 29%; ETA:   0:02:57    
+Progress: 1580556 of 1869312 done; Stage: 84%; Total: 29%; ETA:   0:02:54 .  
+Progress: 1608501 of 1869312 done; Stage: 86%; Total: 30%; ETA:   0:02:51 .. 
+Progress: 1638923 of 1869312 done; Stage: 87%; Total: 30%; ETA:   0:02:47 ...
+Progress: 1672705 of 1869312 done; Stage: 89%; Total: 31%; ETA:   0:02:44    
+Progress: 1708817 of 1869312 done; Stage: 91%; Total: 32%; ETA:   0:02:41 .  
+Progress: 1734657 of 1869312 done; Stage: 92%; Total: 32%; ETA:   0:02:38 .. 
+Progress: 1757953 of 1869312 done; Stage: 94%; Total: 33%; ETA:   0:02:36 ...
+Progress: 1776718 of 1869312 done; Stage: 95%; Total: 33%; ETA:   0:02:35    
+Progress: 1796084 of 1869312 done; Stage: 96%; Total: 33%; ETA:   0:02:33 .  
+Progress: 1816885 of 1869312 done; Stage: 97%; Total: 34%; ETA:   0:02:31 .. 
+Progress: 1833978 of 1869312 done; Stage: 98%; Total: 34%; ETA:   0:02:31 ...
+Progress: 1859763 of 1869312 done; Stage: 99%; Total: 34%; ETA:   0:02:28    
+Progress: 1869312 of 1869312 done; Stage: 100%; Total: 35%; ETA:   0:02:28 .  
+                                                                                       
+                                                                                       
+  1869312 file records processed.                                                        
+
+File verification completed.
+ Phase duration (File record verification): 1.21 minutes.
+Progress: 30925 of 30925 done; Stage: 100%; Total: 30%; ETA:   0:03:04 .. 
+                                                                                       
+                                                                                       
+  30925 large file records processed.                                   
+
+ Phase duration (Orphan file record recovery): 161.89 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 30%; ETA:   0:03:04 ...
+                                                                                       
+                                                                                       
+  0 bad file records processed.                                     
+
+ Phase duration (Bad file record checking): 0.12 milliseconds.
+
+Stage 2: Examining file name linkage ...
+Progress: 8902 of 2433664 done; Stage:  0%; Total: 30%; ETA:   0:03:03    
+Progress: 34442 of 2433664 done; Stage:  1%; Total: 30%; ETA:   0:03:02 .  
+Progress: 60068 of 2433664 done; Stage:  2%; Total: 31%; ETA:   0:02:59 .. 
+Progress: 85589 of 2433664 done; Stage:  3%; Total: 31%; ETA:   0:02:57 ...
+Progress: 112470 of 2433664 done; Stage:  4%; Total: 32%; ETA:   0:02:54    
+Progress: 141225 of 2433664 done; Stage:  5%; Total: 32%; ETA:   0:02:52 .  
+Progress: 168787 of 2433664 done; Stage:  6%; Total: 33%; ETA:   0:02:49 .. 
+Progress: 193656 of 2433664 done; Stage:  7%; Total: 33%; ETA:   0:02:47 ...
+Progress: 218859 of 2433664 done; Stage:  8%; Total: 33%; ETA:   0:02:44    
+Progress: 243400 of 2433664 done; Stage: 10%; Total: 34%; ETA:   0:02:43 .  
+Progress: 270645 of 2433664 done; Stage: 11%; Total: 34%; ETA:   0:02:41 .. 
+Progress: 296532 of 2433664 done; Stage: 12%; Total: 35%; ETA:   0:02:39 ...
+Progress: 324577 of 2433664 done; Stage: 13%; Total: 35%; ETA:   0:02:36    
+Progress: 352960 of 2433664 done; Stage: 14%; Total: 36%; ETA:   0:02:35 .  
+Progress: 378895 of 2433664 done; Stage: 15%; Total: 36%; ETA:   0:02:33 .. 
+Progress: 405671 of 2433664 done; Stage: 16%; Total: 36%; ETA:   0:02:31 ...
+Progress: 432907 of 2433664 done; Stage: 17%; Total: 37%; ETA:   0:02:28    
+Progress: 457679 of 2433664 done; Stage: 18%; Total: 37%; ETA:   0:02:27 .  
+Progress: 483631 of 2433664 done; Stage: 19%; Total: 38%; ETA:   0:02:25 .. 
+Progress: 510736 of 2433664 done; Stage: 20%; Total: 38%; ETA:   0:02:23 ...
+Progress: 536718 of 2433664 done; Stage: 22%; Total: 38%; ETA:   0:02:22    
+Progress: 563623 of 2433664 done; Stage: 23%; Total: 39%; ETA:   0:02:20 .  
+Progress: 590501 of 2433664 done; Stage: 24%; Total: 39%; ETA:   0:02:19 .. 
+Progress: 616557 of 2433664 done; Stage: 25%; Total: 40%; ETA:   0:02:17 ...
+Progress: 640263 of 2433664 done; Stage: 26%; Total: 40%; ETA:   0:02:15    
+Progress: 668485 of 2433664 done; Stage: 27%; Total: 41%; ETA:   0:02:14 .  
+Progress: 699837 of 2433664 done; Stage: 28%; Total: 41%; ETA:   0:02:12 .. 
+Progress: 726198 of 2433664 done; Stage: 29%; Total: 41%; ETA:   0:02:11 ...
+Progress: 754586 of 2433664 done; Stage: 31%; Total: 42%; ETA:   0:02:09    
+Progress: 782842 of 2433664 done; Stage: 32%; Total: 42%; ETA:   0:02:06 .  
+Progress: 808922 of 2433664 done; Stage: 33%; Total: 43%; ETA:   0:02:06 .. 
+Progress: 835365 of 2433664 done; Stage: 34%; Total: 43%; ETA:   0:02:04 ...
+Progress: 863917 of 2433664 done; Stage: 35%; Total: 44%; ETA:   0:02:03    
+Progress: 888626 of 2433664 done; Stage: 36%; Total: 44%; ETA:   0:02:01 .  
+Progress: 919130 of 2433664 done; Stage: 37%; Total: 45%; ETA:   0:01:59 .. 
+Progress: 943306 of 2433664 done; Stage: 38%; Total: 45%; ETA:   0:01:58 ...
+Progress: 969439 of 2433664 done; Stage: 39%; Total: 45%; ETA:   0:01:56    
+Progress: 997074 of 2433664 done; Stage: 40%; Total: 46%; ETA:   0:01:55 .  
+Progress: 1026641 of 2433664 done; Stage: 42%; Total: 46%; ETA:   0:01:53 .. 
+Progress: 1051747 of 2433664 done; Stage: 43%; Total: 47%; ETA:   0:01:51 ...
+Progress: 1076669 of 2433664 done; Stage: 44%; Total: 47%; ETA:   0:01:51    
+Progress: 1101159 of 2433664 done; Stage: 45%; Total: 47%; ETA:   0:01:50 .  
+Progress: 1123663 of 2433664 done; Stage: 46%; Total: 48%; ETA:   0:01:48 .. 
+Progress: 1140647 of 2433664 done; Stage: 46%; Total: 48%; ETA:   0:01:48 ...
+Progress: 1167988 of 2433664 done; Stage: 47%; Total: 49%; ETA:   0:01:47    
+Progress: 1191866 of 2433664 done; Stage: 48%; Total: 49%; ETA:   0:01:45 .  
+Progress: 1217282 of 2433664 done; Stage: 50%; Total: 49%; ETA:   0:01:45 .. 
+Progress: 1252166 of 2433664 done; Stage: 51%; Total: 50%; ETA:   0:01:43 ...
+Progress: 1289330 of 2433664 done; Stage: 52%; Total: 50%; ETA:   0:01:40    
+Progress: 1325690 of 2433664 done; Stage: 54%; Total: 51%; ETA:   0:01:39 .  
+Progress: 1353871 of 2433664 done; Stage: 55%; Total: 51%; ETA:   0:01:37 .. 
+Progress: 1380440 of 2433664 done; Stage: 56%; Total: 52%; ETA:   0:01:37 ...
+Progress: 1408546 of 2433664 done; Stage: 57%; Total: 52%; ETA:   0:01:35    
+Progress: 1436153 of 2433664 done; Stage: 59%; Total: 53%; ETA:   0:01:34 .  
+Progress: 1463576 of 2433664 done; Stage: 60%; Total: 53%; ETA:   0:01:32 .. 
+Progress: 1490493 of 2433664 done; Stage: 61%; Total: 54%; ETA:   0:01:32 ...
+Progress: 1531714 of 2433664 done; Stage: 62%; Total: 54%; ETA:   0:01:31    
+Progress: 1577517 of 2433664 done; Stage: 64%; Total: 55%; ETA:   0:01:27 .  
+Progress: 1622609 of 2433664 done; Stage: 66%; Total: 56%; ETA:   0:01:26 .. 
+Progress: 1668001 of 2433664 done; Stage: 68%; Total: 56%; ETA:   0:01:24 ...
+Progress: 1714044 of 2433664 done; Stage: 70%; Total: 57%; ETA:   0:01:21    
+Progress: 1760247 of 2433664 done; Stage: 72%; Total: 58%; ETA:   0:01:19 .  
+Progress: 1805593 of 2433664 done; Stage: 74%; Total: 59%; ETA:   0:01:18 .. 
+Progress: 1841470 of 2433664 done; Stage: 75%; Total: 59%; ETA:   0:01:16 ...
+Progress: 1 of 1329 done; Stage:  0%; Total: 60%; ETA:   0:01:15    
+Progress: 1329 of 1329 done; Stage: 100%; Total: 60%; ETA:   0:01:15 .  
+                                                                                       
+                                                                                       
+  1329 reparse records processed.                                      
+
+Progress: 1869751 of 2433664 done; Stage: 76%; Total: 60%; ETA:   0:01:15 .. 
+Progress: 1870555 of 2433664 done; Stage: 76%; Total: 60%; ETA:   0:01:15 ...
+Progress: 1872069 of 2433664 done; Stage: 76%; Total: 60%; ETA:   0:01:15    
+Progress: 1873148 of 2433664 done; Stage: 76%; Total: 60%; ETA:   0:01:15 .  
+Progress: 1874233 of 2433664 done; Stage: 77%; Total: 60%; ETA:   0:01:15 .. 
+Progress: 1875191 of 2433664 done; Stage: 77%; Total: 60%; ETA:   0:01:15 ...
+Progress: 1876517 of 2433664 done; Stage: 77%; Total: 60%; ETA:   0:01:15    
+Progress: 1877273 of 2433664 done; Stage: 77%; Total: 60%; ETA:   0:01:15 .  
+Progress: 1878148 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15 .. 
+Progress: 1878869 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15 ...
+Progress: 1880213 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15    
+Progress: 1881233 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15 .  
+Progress: 1882315 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15 .. 
+Progress: 1883602 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15 ...
+Progress: 1884851 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15    
+Progress: 1885170 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15 .  
+Progress: 1885732 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15 .. 
+Progress: 1886805 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15 ...
+Progress: 1887406 of 2433664 done; Stage: 77%; Total: 61%; ETA:   0:01:15    
+Progress: 1888202 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 .  
+Progress: 1888766 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 .. 
+Progress: 1889657 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 ...
+Progress: 1891128 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15    
+Progress: 1891961 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 .  
+Progress: 1892971 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 .. 
+Progress: 1894070 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 ...
+Progress: 1895451 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15    
+Progress: 1896419 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 .  
+Progress: 1897395 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 .. 
+Progress: 1898100 of 2433664 done; Stage: 77%; Total: 62%; ETA:   0:01:15 ...
+Progress: 1899104 of 2433664 done; Stage: 78%; Total: 63%; ETA:   0:01:15    
+Progress: 1899713 of 2433664 done; Stage: 78%; Total: 63%; ETA:   0:01:15 .  
+Progress: 1901216 of 2433664 done; Stage: 78%; Total: 63%; ETA:   0:01:15 .. 
+Progress: 1902782 of 2433664 done; Stage: 78%; Total: 63%; ETA:   0:01:15 ...
+Progress: 1903634 of 2433664 done; Stage: 78%; Total: 63%; ETA:   0:01:15    
+Progress: 1904779 of 2433664 done; Stage: 78%; Total: 63%; ETA:   0:01:15 .  
+Progress: 1906290 of 2433664 done; Stage: 78%; Total: 63%; ETA:   0:01:15 .. 
+Progress: 1906459 of 2433664 done; Stage: 78%; Total: 64%; ETA:   0:01:14 ...
+Progress: 1907603 of 2433664 done; Stage: 78%; Total: 64%; ETA:   0:01:13    
+Progress: 1908561 of 2433664 done; Stage: 78%; Total: 64%; ETA:   0:01:13 .  
+Progress: 1909009 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11 .. 
+Progress: 1910360 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11 ...
+Progress: 1911602 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11    
+Progress: 1913390 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11 .  
+Progress: 1915089 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11 .. 
+Progress: 1916514 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11 ...
+Progress: 1917964 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11    
+Progress: 1919518 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11 .  
+Progress: 1920759 of 2433664 done; Stage: 78%; Total: 65%; ETA:   0:01:11 .. 
+Progress: 1922676 of 2433664 done; Stage: 79%; Total: 65%; ETA:   0:01:11 ...
+Progress: 1923368 of 2433664 done; Stage: 79%; Total: 66%; ETA:   0:01:11    
+Progress: 1923958 of 2433664 done; Stage: 79%; Total: 66%; ETA:   0:01:10 .  
+Progress: 1925947 of 2433664 done; Stage: 79%; Total: 66%; ETA:   0:01:10 .. 
+Progress: 1927944 of 2433664 done; Stage: 79%; Total: 66%; ETA:   0:01:10 ...
+Progress: 1929926 of 2433664 done; Stage: 79%; Total: 66%; ETA:   0:01:10    
+Progress: 1931056 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 .  
+Progress: 1932033 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 .. 
+Progress: 1932968 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 ...
+Progress: 1933948 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10    
+Progress: 1934614 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 .  
+Progress: 1935735 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 .. 
+Progress: 1936490 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 ...
+Progress: 1937506 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10    
+Progress: 1938705 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 .  
+Progress: 1939700 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 .. 
+Progress: 1940605 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10 ...
+Progress: 1941791 of 2433664 done; Stage: 79%; Total: 67%; ETA:   0:01:10    
+Progress: 1942600 of 2433664 done; Stage: 79%; Total: 68%; ETA:   0:01:08 .  
+Progress: 1943074 of 2433664 done; Stage: 79%; Total: 68%; ETA:   0:01:08 .. 
+Progress: 1943703 of 2433664 done; Stage: 79%; Total: 68%; ETA:   0:01:08 ...
+Progress: 1944651 of 2433664 done; Stage: 79%; Total: 68%; ETA:   0:01:08    
+Progress: 1945146 of 2433664 done; Stage: 79%; Total: 68%; ETA:   0:01:08 .  
+Progress: 1945717 of 2433664 done; Stage: 79%; Total: 68%; ETA:   0:01:08 .. 
+Progress: 1946109 of 2433664 done; Stage: 79%; Total: 68%; ETA:   0:01:08 ...
+Progress: 1947255 of 2433664 done; Stage: 80%; Total: 68%; ETA:   0:01:08    
+Progress: 1947953 of 2433664 done; Stage: 80%; Total: 68%; ETA:   0:01:08 .  
+Progress: 1948415 of 2433664 done; Stage: 80%; Total: 68%; ETA:   0:01:08 .. 
+Progress: 1949624 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:08 ...
+Progress: 1950561 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:08    
+Progress: 1951280 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:08 .  
+Progress: 1953026 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:08 .. 
+Progress: 1954150 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:08 ...
+Progress: 1955212 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:08    
+Progress: 1956795 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:08 .  
+Progress: 1958399 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:07 .. 
+Progress: 1959629 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:07 ...
+Progress: 1960651 of 2433664 done; Stage: 80%; Total: 69%; ETA:   0:01:07    
+Progress: 1961250 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07 .  
+Progress: 1961780 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07 .. 
+Progress: 1962438 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07 ...
+Progress: 1963219 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07    
+Progress: 1964694 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07 .  
+Progress: 1965792 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07 .. 
+Progress: 1966922 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07 ...
+Progress: 1967580 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07    
+Progress: 1968077 of 2433664 done; Stage: 80%; Total: 70%; ETA:   0:01:07 .  
+Progress: 1969177 of 2433664 done; Stage: 80%; Total: 71%; ETA:   0:01:07 .. 
+Progress: 1970437 of 2433664 done; Stage: 80%; Total: 71%; ETA:   0:01:07 ...
+Progress: 1971608 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:07    
+Progress: 1972546 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 .  
+Progress: 1973541 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 .. 
+Progress: 1974060 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 ...
+Progress: 1975087 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05    
+Progress: 1976042 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 .  
+Progress: 1977304 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 .. 
+Progress: 1978432 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 ...
+Progress: 1979920 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05    
+Progress: 1981415 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 .  
+Progress: 1982585 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 .. 
+Progress: 1983689 of 2433664 done; Stage: 81%; Total: 71%; ETA:   0:01:05 ...
+Progress: 1985292 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05    
+Progress: 1986570 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05 .  
+Progress: 1987547 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05 .. 
+Progress: 1988587 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05 ...
+Progress: 1989863 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05    
+Progress: 1990707 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05 .  
+Progress: 1992062 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05 .. 
+Progress: 1993431 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05 ...
+Progress: 1994386 of 2433664 done; Stage: 81%; Total: 72%; ETA:   0:01:05    
+Progress: 1996043 of 2433664 done; Stage: 82%; Total: 72%; ETA:   0:01:05 .  
+Progress: 1997406 of 2433664 done; Stage: 82%; Total: 72%; ETA:   0:01:05 .. 
+Progress: 1998666 of 2433664 done; Stage: 82%; Total: 72%; ETA:   0:01:05 ...
+Progress: 1999412 of 2433664 done; Stage: 82%; Total: 72%; ETA:   0:01:05    
+Progress: 1999911 of 2433664 done; Stage: 82%; Total: 72%; ETA:   0:01:05 .  
+Progress: 2001167 of 2433664 done; Stage: 82%; Total: 72%; ETA:   0:01:05 .. 
+Progress: 2002471 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05 ...
+Progress: 2003317 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05    
+Progress: 2003985 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05 .  
+Progress: 2004541 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05 .. 
+Progress: 2004943 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05 ...
+Progress: 2005970 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05    
+Progress: 2007002 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05 .  
+Progress: 2007826 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05 .. 
+Progress: 2008910 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05 ...
+Progress: 2010057 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:05    
+Progress: 2010687 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:04 .  
+Progress: 2012006 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:03 .. 
+Progress: 2013330 of 2433664 done; Stage: 82%; Total: 73%; ETA:   0:01:03 ...
+Progress: 2014370 of 2433664 done; Stage: 82%; Total: 74%; ETA:   0:01:03    
+Progress: 2015998 of 2433664 done; Stage: 82%; Total: 74%; ETA:   0:01:03 .  
+Progress: 2017305 of 2433664 done; Stage: 82%; Total: 74%; ETA:   0:01:03 .. 
+Progress: 2018306 of 2433664 done; Stage: 82%; Total: 74%; ETA:   0:01:03 ...
+Progress: 2019901 of 2433664 done; Stage: 82%; Total: 74%; ETA:   0:01:03    
+Progress: 2021606 of 2433664 done; Stage: 83%; Total: 74%; ETA:   0:01:03 .  
+Progress: 2022545 of 2433664 done; Stage: 83%; Total: 74%; ETA:   0:01:03 .. 
+Progress: 2023864 of 2433664 done; Stage: 83%; Total: 74%; ETA:   0:01:03 ...
+Progress: 2025059 of 2433664 done; Stage: 83%; Total: 74%; ETA:   0:01:03    
+Progress: 2026660 of 2433664 done; Stage: 83%; Total: 74%; ETA:   0:01:03 .  
+Progress: 2028188 of 2433664 done; Stage: 83%; Total: 74%; ETA:   0:01:03 .. 
+Progress: 2029224 of 2433664 done; Stage: 83%; Total: 74%; ETA:   0:01:03 ...
+Progress: 2030795 of 2433664 done; Stage: 83%; Total: 75%; ETA:   0:01:03    
+Progress: 2032544 of 2433664 done; Stage: 83%; Total: 75%; ETA:   0:01:03 .  
+Progress: 2034355 of 2433664 done; Stage: 83%; Total: 75%; ETA:   0:01:02 .. 
+Progress: 2036133 of 2433664 done; Stage: 83%; Total: 75%; ETA:   0:01:02 ...
+Progress: 2038796 of 2433664 done; Stage: 83%; Total: 75%; ETA:   0:01:02    
+Progress: 2040288 of 2433664 done; Stage: 83%; Total: 75%; ETA:   0:01:02 .  
+Progress: 2042024 of 2433664 done; Stage: 83%; Total: 75%; ETA:   0:01:02 .. 
+Progress: 2043794 of 2433664 done; Stage: 83%; Total: 75%; ETA:   0:01:02 ...
+Progress: 2044346 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00    
+Progress: 2045350 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 .  
+Progress: 2046198 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 .. 
+Progress: 2047215 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 ...
+Progress: 2048794 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00    
+Progress: 2050129 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 .  
+Progress: 2051921 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 .. 
+Progress: 2053156 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 ...
+Progress: 2054747 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:00:59    
+Progress: 2056235 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:00:59 .  
+Progress: 2057207 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:00:59 .. 
+Progress: 2058344 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 ...
+Progress: 2059960 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00    
+Progress: 2061489 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 .  
+Progress: 2062907 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 .. 
+Progress: 2063772 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 ...
+Progress: 2064176 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00    
+Progress: 2064554 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 .  
+Progress: 2064927 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 .. 
+Progress: 2065549 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:00 ...
+Progress: 2066760 of 2433664 done; Stage: 84%; Total: 77%; ETA:   0:01:00    
+Progress: 2067620 of 2433664 done; Stage: 84%; Total: 77%; ETA:   0:01:00 .  
+Progress: 2068492 of 2433664 done; Stage: 84%; Total: 76%; ETA:   0:01:02 .. 
+Progress: 2068910 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02 ...
+Progress: 2069535 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02    
+Progress: 2070177 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02 .  
+Progress: 2070982 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02 .. 
+Progress: 2072752 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02 ...
+Progress: 2074182 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02    
+Progress: 2075966 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02 .  
+Progress: 2077289 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02 .. 
+Progress: 2078797 of 2433664 done; Stage: 85%; Total: 77%; ETA:   0:01:02 ...
+Progress: 2081328 of 2433664 done; Stage: 85%; Total: 77%; ETA:   0:01:02    
+Progress: 2084469 of 2433664 done; Stage: 85%; Total: 77%; ETA:   0:01:02 .  
+Progress: 2086153 of 2433664 done; Stage: 85%; Total: 77%; ETA:   0:01:02 .. 
+Progress: 2086451 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02 ...
+Progress: 2087944 of 2433664 done; Stage: 85%; Total: 76%; ETA:   0:01:02    
+Progress: 2089565 of 2433664 done; Stage: 85%; Total: 77%; ETA:   0:01:02 .  
+Progress: 2091724 of 2433664 done; Stage: 85%; Total: 77%; ETA:   0:01:02 .. 
+Progress: 2093526 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 ...
+Progress: 2094568 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02    
+Progress: 2095076 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 .  
+Progress: 2096693 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 .. 
+Progress: 2098230 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 ...
+Progress: 2099973 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02    
+Progress: 2101785 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 .  
+Progress: 2103212 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 .. 
+Progress: 2104024 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 ...
+Progress: 2104663 of 2433664 done; Stage: 86%; Total: 78%; ETA:   0:01:00    
+Progress: 2105621 of 2433664 done; Stage: 86%; Total: 78%; ETA:   0:01:00 .  
+Progress: 2107436 of 2433664 done; Stage: 86%; Total: 78%; ETA:   0:01:00 .. 
+Progress: 2108666 of 2433664 done; Stage: 86%; Total: 78%; ETA:   0:01:00 ...
+Progress: 2109863 of 2433664 done; Stage: 86%; Total: 78%; ETA:   0:01:00    
+Progress: 2111116 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 .  
+Progress: 2112541 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 .. 
+Progress: 2113863 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 ...
+Progress: 2115202 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02    
+Progress: 2116716 of 2433664 done; Stage: 86%; Total: 77%; ETA:   0:01:02 .  
+Progress: 2117887 of 2433664 done; Stage: 87%; Total: 77%; ETA:   0:01:02 .. 
+Progress: 2118925 of 2433664 done; Stage: 87%; Total: 77%; ETA:   0:01:02 ...
+Progress: 2120325 of 2433664 done; Stage: 87%; Total: 77%; ETA:   0:01:02    
+Progress: 2121320 of 2433664 done; Stage: 87%; Total: 77%; ETA:   0:01:02 .  
+Progress: 2122003 of 2433664 done; Stage: 87%; Total: 77%; ETA:   0:01:02 .. 
+Progress: 2122504 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 ...
+Progress: 2122845 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02    
+Progress: 2124161 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 .  
+Progress: 2125042 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 .. 
+Progress: 2125575 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 ...
+Progress: 2125904 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02    
+Progress: 2126822 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 .  
+Progress: 2128061 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 .. 
+Progress: 2129598 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 ...
+Progress: 2130654 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02    
+Progress: 2132297 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 .  
+Progress: 2133691 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 .. 
+Progress: 2134552 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 ...
+Progress: 2137614 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02    
+Progress: 2140552 of 2433664 done; Stage: 87%; Total: 78%; ETA:   0:01:02 .  
+Progress: 2141834 of 2433664 done; Stage: 88%; Total: 78%; ETA:   0:01:02 .. 
+Progress: 2142449 of 2433664 done; Stage: 88%; Total: 78%; ETA:   0:01:02 ...
+Progress: 2142934 of 2433664 done; Stage: 88%; Total: 78%; ETA:   0:01:02    
+Progress: 2143084 of 2433664 done; Stage: 88%; Total: 78%; ETA:   0:01:02 .  
+Progress: 2143440 of 2433664 done; Stage: 88%; Total: 78%; ETA:   0:01:02 .. 
+Progress: 2144273 of 2433664 done; Stage: 88%; Total: 79%; ETA:   0:01:02 ...
+Progress: 2145912 of 2433664 done; Stage: 88%; Total: 79%; ETA:   0:01:02    
+Progress: 2146753 of 2433664 done; Stage: 88%; Total: 79%; ETA:   0:01:02 .  
+Progress: 2147478 of 2433664 done; Stage: 88%; Total: 79%; ETA:   0:01:02 .. 
+Progress: 2149354 of 2433664 done; Stage: 88%; Total: 78%; ETA:   0:01:04 ...
+Progress: 2150028 of 2433664 done; Stage: 88%; Total: 78%; ETA:   0:01:04    
+Progress: 2151196 of 2433664 done; Stage: 88%; Total: 78%; ETA:   0:01:03 .  
+Progress: 2433664 of 2433664 done; Stage: 100%; Total: 79%; ETA:   0:01:03 .. 
+                                                                                       
+                                                                                       
+  2433664 index entries processed.                                                       
+
+Index verification completed.
+ Phase duration (Index verification): 2.72 minutes.
+Progress: 1 of 0 done; Stage: 99%; Total: 79%; ETA:   0:01:04 ...
+Progress: 0 of 0 done; Stage: 99%; Total: 79%; ETA:   0:01:04    
+                                                                                       
+                                                                                       
+  0 unindexed files scanned.                                        
+
+ Phase duration (Orphan reconnection): 23.45 seconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 79%; ETA:   0:01:04 .  
+                                                                                       
+                                                                                       
+  0 unindexed files recovered to lost and found.                    
+
+ Phase duration (Orphan recovery to lost and found): 0.18 milliseconds.
+Progress: 1329 of 1329 done; Stage: 100%; Total: 79%; ETA:   0:01:05 .. 
+                                                                                       
+                                                                                       
+  1329 reparse records processed.                                      
+
+ Phase duration (Reparse point and Object ID verification): 36.44 milliseconds.
+
+Stage 3: Examining security descriptors ...
+Security descriptor verification completed.
+ Phase duration (Security descriptor verification): 1.97 seconds.
+Progress: 34 of 34 done; Stage: 100%; Total: 99%; ETA:   0:00:00 ...
+                                                                                       
+                                                                                       
+  282177 data files processed.                                           
+
+ Phase duration (Data attribute verification): 0.19 milliseconds.
+CHKDSK is verifying Usn Journal...
+Progress: 0 of 4430 done; Stage:  0%; Total: 99%; ETA:   0:00:00    
+Progress: 2140 of 4430 done; Stage: 48%; Total: 96%; ETA:   0:00:09 .  
+Progress: 4430 of 4430 done; Stage: 100%; Total: 96%; ETA:   0:00:09 .. 
+                                                                                       
+                                                                                       
+  36290776 USN bytes processed.                                                           
+
+Usn Journal verification completed.
+ Phase duration (USN journal verification): 609.90 milliseconds.
+The Volume Bitmap is incorrect.
+Windows has checked the file system and found problems.
+Please run chkdsk /scan to find the problems and queue them for repair.
+
+ 248934951 KB total disk space.
+ 202412740 KB in 995363 files.
+    577000 KB in 282178 indexes.
+         0 KB in bad sectors.
+   1999839 KB in use by the system.
+     65536 KB occupied by the log file.
+  43945372 KB available on disk.
+
+      4096 bytes in each allocation unit.
+  62233737 total allocation units on disk.
+  10986343 allocation units available on disk.
+Total duration: 4.37 minutes (262696 ms).

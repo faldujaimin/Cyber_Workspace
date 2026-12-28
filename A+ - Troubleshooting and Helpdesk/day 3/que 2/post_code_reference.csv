@@ -1,0 +1,10 @@
+Indicator_Type,Indicator,Meaning,First_Safe_Action,Manual_Page
+Maker_Model,"Dell Inc. - Inspiron 5559 (SKU 06B2, BIOS 1.9.0)",Reference source: Dell Support KB 000132041 & Inspiron 5559 support docs,Read-only reference; do not disassemble or modify BIOS settings unless required,NOT_IN_MANUAL
+LED,"2 amber, 1 white flashes",CPU failure (Dell diagnostic LED pattern),Run Dell Preboot System Assessment (F12) and contact Dell Support if it persists,NOT_IN_MANUAL
+LED,"2 amber, 2 white flashes",System board / BIOS ROM failure,Verify AC power and check Dell Support for BIOS recovery options,NOT_IN_MANUAL
+LED,"2 amber, 3 white flashes",No memory / RAM detected,"Power off, unplug AC adapter, and inspect/reseat memory only if authorized",NOT_IN_MANUAL
+LED,"2 amber, 4 white flashes",Memory / RAM failure,Run F12 diagnostics and test external display to isolate panel vs. memory,NOT_IN_MANUAL
+LED,"2 amber, 6 white flashes",System board / chipset error (reported on Inspiron 5559),"Perform a power drain (unplug AC, hold power button) and check Dell Support",NOT_IN_MANUAL
+LED,Alternating amber and white flashes,Unsupported or unrecognized AC adapter / battery power state,Verify original Dell AC adapter connection and wall outlet before continuing,NOT_IN_MANUAL
+Beep,3-3-3-3 looping beeps,BIOS / chipset / clock / controller POST fault (Dell notebook beep guidance),"Power off via power button, disconnect peripherals, and run F12 diagnostics",NOT_IN_MANUAL
+On-screen,Hard Drive - self test unsuccessful (ePSA Error Code 142),Storage drive self-test failure detected during preboot diagnostics,Back up critical files immediately and run full F12 storage diagnostics,NOT_IN_MANUAL

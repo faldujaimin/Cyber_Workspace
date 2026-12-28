@@ -1,0 +1,5 @@
+﻿Client: Rangoli Textiles (Surat)
+Mode: Standard
+Command: Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='Microsoft-Windows-MemoryDiagnostics-Results'} -MaxEvents 1 | Format-List TimeCreated,Id,Message
+
+No MemoryDiagnostics-Results event found yet.

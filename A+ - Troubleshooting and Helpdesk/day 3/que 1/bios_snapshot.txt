@@ -1,0 +1,11 @@
+﻿=== Gyan Setu Classes — Read-Only BIOS/UEFI Record ===
+Captured: 2026-12-28 17:27:40 +05:30
+
+--- Win32_BIOS ---
+Manufacturer      : Dell Inc.
+SMBIOSBIOSVersion : 1.9.0
+ReleaseDate       : 9/7/2020 5:30:00 AM
+
+--- msinfo32 ---
+BIOS Mode	UEFI	
+Secure Boot State	On	
