@@ -1,0 +1,11 @@
+﻿Ticket: NO-102 (Random restarts)
+Captured: 2026-12-28 17:51:43 +05:30
+Command: Get-WinEvent -FilterHashtable @{LogName='System';Id=41,1074,6008;StartTime=(Get-Date).AddDays(-30)} -ErrorAction SilentlyContinue | Group-Object Id | Select-Object Count,Name
+
+Count Name
+----- ----
+  140 1074
+    4 41  
+    4 6008
+
+Planned: 140 / Unexpected: 8

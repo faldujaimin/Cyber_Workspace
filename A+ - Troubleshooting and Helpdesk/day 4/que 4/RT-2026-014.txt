@@ -1,0 +1,11 @@
+Ticket_ID: RT-2026-014
+Client: Rangoli Textiles (Surat)
+Terminal: RT-PC-04
+Target_System: Dell Inspiron 5559 (BIOS 1.9.0, SKU 06B2)
+Captured: 2026-12-28
+Reported_Symptom: Billing terminal RT-PC-04 freezes intermittently during invoice printing and rebooted unexpectedly once on shift.
+RAM: PENDING | cmd: Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='Microsoft-Windows-MemoryDiagnostics-Results'} -MaxEvents 1 | Format-List TimeCreated,Id,Message | quote: "<NOT_IN_SESSION: ram_test_result.txt was not uploaded; no result invented>"
+STORAGE: PENDING | cmd: chkdsk C: && Get-PhysicalDisk | Get-StorageReliabilityCounter | Format-List Temperature,Wear,ReadErrorsTotal,WriteErrorsTotal,PowerOnHours | quote: "<NOT_IN_SESSION: disk_check.txt was not uploaded; no result invented>"
+DISPLAY: PENDING | cmd: dxdiag /t gpu_report.txt && Get-WinEvent -FilterHashtable @{LogName='System';ProviderName='Display';StartTime=(Get-Date).AddDays(-30)} | quote: "<NOT_IN_SESSION: gpu_health.txt was not uploaded; dxdiag block was Ctrl+C interrupted and no result invented>"
+Action: Monitor
+Notes: All three Rangoli Textiles evidence files (ram_test_result.txt, disk_check.txt, gpu_health.txt) are absent from this session environment, so no PASS/WARN/FAIL verdict or invented quote was entered. After running the local commands and collecting those three files, replace each PENDING verdict with PASS/WARN/FAIL and one real quoted line from the corresponding file before finalizing RT-2026-014.txt.
